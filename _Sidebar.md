@@ -14,6 +14,7 @@
 
 ## Project
 * [Workflow]()
+* [Class Assignments]()
 * [Coding Agreements]()
 
 ## Logboek
