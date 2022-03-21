@@ -13,9 +13,10 @@
 * [Coding Agreements](https://github.com/Michiel1998/Matchingapp-team2/wiki/agreements)
 
 ## Research
-* [Onderzoek bla]()
-* [Onderzoek bli]()
-* [Onderzoek bloe]()
+* [Onderzoek Danian - Security (helmet)]()
+* [Onderzoek Laiba - Production (bundlers)]()
+* [Onderzoek Michiel - Production (error handling)]()
+* [Onderzoek Yara - API (node-mailer)]()
 * [Sources](https://github.com/Michiel1998/Matchingapp-team2/wiki/sources)
 
 ## Logboek
