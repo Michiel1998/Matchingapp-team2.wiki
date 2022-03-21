@@ -15,7 +15,7 @@
 ## Research
 * [Onderzoek Danian - Security (helmet)](https://github.com/Michiel1998/Matchingapp-team2/wiki/onderzoek-danian)
 * [Onderzoek Laiba - Production (bundlers)](https://github.com/Michiel1998/Matchingapp-team2/wiki/onderzoek-laiba)
-* [Onderzoek Michiel - Production (error handling)](https://github.com/Michiel1998/Matchingapp-team2/wiki/onderzoek-michiel)
+* [Onderzoek Michiel - Database (mongoose)](https://github.com/Michiel1998/Matchingapp-team2/wiki/onderzoek-michiel)
 * [Onderzoek Yara - API (node-mailer)](https://github.com/Michiel1998/Matchingapp-team2/wiki/onderzoek-yara)
 * [Sources](https://github.com/Michiel1998/Matchingapp-team2/wiki/sources)
 
