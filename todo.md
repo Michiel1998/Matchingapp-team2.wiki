@@ -2,16 +2,18 @@
 
 ## Lijstje To Do gezamelijk:
 
-- [ ] 1
-- [ ] 2
-- [ ] 3
-- [ ] 4
-- [ ] 5
-- [ ] 6
+- [ ] Wireframes
+- [ ] Wireflow
+- [ ] Onderzoek naar styling
+- [ ] Opzet HTML
+- [ ] Opzet CSS
+- [ ] Opzet JavaScript
+- [ ] Opzet Back-End
+- [ ] lorem ipsum
 
 ## Lijstje To Do Danian:
 
-- [ ] 1
+- [ ] Onderzoek
 - [ ] 2
 - [ ] 3
 - [ ] 4
@@ -20,7 +22,7 @@
 
 ## Lijstje To Do Laiba:
 
-- [ ] 1
+- [ ] Onderzoek
 - [ ] 2
 - [ ] 3
 - [ ] 4
@@ -29,7 +31,7 @@
 
 ## Lijstje To Do Michiel:
 
-- [ ] 1
+- [ ] Onderzoek
 - [ ] 2
 - [ ] 3
 - [ ] 4
@@ -38,7 +40,7 @@
 
 ## Lijstje To Do Yara:
 
-- [ ] 1
+- [ ] Onderzoek
 - [ ] 2
 - [ ] 3
 - [ ] 4
