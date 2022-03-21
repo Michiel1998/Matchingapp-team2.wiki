@@ -8,5 +8,8 @@
 ## Project
 * [Workflow]()
 * [Coding Standards]()
+
+## Logboek
 * [Progress]()
+* [Meetings]()
 * [Feedback]()
