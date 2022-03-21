@@ -6,6 +6,12 @@
 * [Interface]()
 * [Design & Styling]()
 
+## Research
+* [Onderzoek bla]()
+* [Onderzoek bli]()
+* [Onderzoek bloe]()
+* [Sources]()
+
 ## Project
 * [Workflow]()
 * [Coding Agreements]()
