@@ -8,7 +8,7 @@
 
 ## Project
 * [Workflow]()
-* [Coding Afspraken]()
+* [Coding Agreements]()
 
 ## Logboek
 * [Progress]()
