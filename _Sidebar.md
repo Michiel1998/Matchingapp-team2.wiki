@@ -5,9 +5,8 @@
 * [Interface]()
 * [Design & Styling]()
 
-## Concept
-* []()
-* []()
-* []()
-* []()
-* []()
+## Project
+* [Workflow]()
+* [Coding Standards]()
+* [Progress]()
+* [Feedback]()
