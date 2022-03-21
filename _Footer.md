@@ -1,1 +1,1 @@
-Project Tech | Team 2 | CMD, HVA | Jaar 2, 2022 | Damian, Michiel, Laiba, Yara
+Project Tech | Team 2 | CMD, HVA | Jaar 2, 2022 | Damian, Michiel, Laiba & Yara
