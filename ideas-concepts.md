@@ -1,2 +1,35 @@
 # Ideas & Concept
 
+## Ons concept
+
+Ons idee is een matching applicatie voor het zoeken naar kroegen/cafés, gericht op studenten.
+
+Studenten komen op onze app, zoekend naar een leuke kroeg, café of bar die bij hun past, kunnen deze kroegen (etc.) vervolgens toevoegen aan een lijst met favorieten, en kan je op een kroeg klikken met daar een detail pagina met informatie over die kroeg (adress, openingstijden, reviews, aanbod, contact, fotos). 
+
+Mocht de student een kroeg gevonden hebben, daar zijn, maar geen idee wat ze zouden willen bestellen, kunnen ze gebruik maken van onze "Cocktail Generator", die uit een selectie van cocktails, één willekeurige cocktail uitkiest voor je. Hij laat dan vervolgens je een plaatje van de cocktail zien met de naam en ingrediënten en deze kan de student laten zien bij de bar!
+
+## Eindresultaat
+
+## Conceptualisatie
+
+### Ontstaan
+
+Dit idee is voortgekomen uit een brainstorm sessie met ons team, waarbij we het er allemaal mee eens waren dat dit een super tof concept is om uit te werken.
+
+We begonnen dus met het brainstormen over een concept, en hebben gelijk na gedacht over wat voor soort schermen we daarvoor nodig zouden hebben, welke features we toe zouden kunnen passen, en een beetje gedacht over wat wireframe schetsen.
+
+<img src="https://user-images.githubusercontent.com/27287809/160257532-c0012276-4936-4539-b3a9-ce6ac66d8dcd.jpg" width="350"/>
+
+>
+> Schetsen voor welke schermen hebben we nodig
+>
+> Wireframe schets
+
+### Styling Research
+
+<img src="https://user-images.githubusercontent.com/27287809/160258087-418b1360-79d1-4278-b6ae-2e6ece34135c.jpg" width="400" align="right"/>
+Vervolgens zijn wij onderzoek gaan doen naar kleurgebruik, lettertypes, en andere styling en zijn hiermee verder gegaan met het designen van onze app.
+Bij het vragen aan wat studenten aan welke kleuren zij moesten denken bij het woord 'café' of 'kroeg', of bij het woord 'studentencafé', kwam hier uit dat de kleuren _bruin_ , _rood_ , en _groen_ veel gekozen werd hiervoor. Ook _pasteltinten_ of _warme kleuren_ werden vaak genoemd.
+Aan de hand van deze antwoorden hebben wij in eerste instantie een kleurenpalet opgesteld, die wij wilde implementeren in ons concept:
+
+
