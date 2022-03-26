@@ -32,3 +32,4 @@ Vervolgens zijn wij onderzoek gaan doen naar kleurgebruik, lettertypes, en ander
 Bij het vragen aan wat studenten aan welke kleuren zij moesten denken bij het woord 'café' of 'kroeg', of bij het woord 'studentencafé', kwam hier uit dat de kleuren 'bruin', 'rood'', en 'groen' veel gekozen werd hiervoor. Ook 'pasteltinten' of 'warme kleuren' werden vaak genoemd.
 Aan de hand van deze antwoorden, en aan de hand van onderzoek naar de betekenis van bepaalde kleuren, hebben wij in eerste instantie een kleurenpalet opgesteld, die wij wilde implementeren in ons concept:
 
+Deze kleuren hebben wij geprobeerd toe te passen in het concept, maar waren hier uiteindelijk niet tevreden mee en hebben daarom besloten niet dit kleurenpalet te gebruiken. Wel zijn we hierdoor op meer ideeën gekomen over welke kleuren we wel zouden willen implementeren, meer daarover in de pagina over [Design & Styling](https://github.com/Michiel1998/Matchingapp-team2/wiki/design) van onze app.
