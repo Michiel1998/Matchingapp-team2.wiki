@@ -23,5 +23,6 @@ In de eerste versie hebben wij de volgende schermen uitgewerkt:
 <img width="173" alt="Schermafbeelding 2022-03-28 om 11 56 34" src="https://user-images.githubusercontent.com/94360732/160374582-f95b18f5-98e8-4df5-95aa-e04975f73efb.png">
 
 
+## Tweede versie
 
 
