@@ -23,6 +23,15 @@ In de eerste versie hebben wij de volgende schermen uitgewerkt:
 <img width="173" alt="Schermafbeelding 2022-03-28 om 11 56 34" src="https://user-images.githubusercontent.com/94360732/160374582-f95b18f5-98e8-4df5-95aa-e04975f73efb.png">
 
 
-## Tweede versie
+## Eind versie 
+Na het maken van de eerste versie zijn we verder gegaan met itereren van het eindontwerp. 
+Zoals eerder genoemd, waren de eerste schermen best wel basic. De plan is om het verder vorm te geven en meer in details te gaan wat er precies op een pagina moet komen. 
+Wij hebben veel gebrainstormd en we hebben een en ander aangepast aan onze design. 
+We hebben meer pagina’s gemaakt, we hebben ook besloten ander kleurenpalet te gebruiken, de invoervelden hebben we wat meer details gegeven en de fonts aangepast. Verder hebben we ook de navigatiebalk veranderd (het was eerst boven, we hebben het verplaatst naar beneden). De header is ook meer gaan aansluiten op onze sfeer (een drankje doen). 
 
+Het resultaat: 
+lofi 
+
+
+hifi
 
