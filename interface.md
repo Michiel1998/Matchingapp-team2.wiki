@@ -16,11 +16,11 @@ In de eerste versie hebben wij de volgende schermen uitgewerkt:
 **Schermen**
 
 <img width="173" alt="Schermafbeelding 2022-03-28 om 11 51 35" src="https://user-images.githubusercontent.com/94360732/160374439-22239960-fae9-477a-b162-2c0140e933d1.png">
-<img width="172" alt="Schermafbeelding 2022-03-28 om 11 51 51" src="https://user-images.githubusercontent.com/94360732/160374462-980c0ac8-8b26-4137-8772-907738a8ece2.png">
-<img width="297" alt="Schermafbeelding 2022-03-28 om 11 56 14" src="https://user-images.githubusercontent.com/94360732/160374477-1fbac759-9535-4c9a-98f1-509bd62a8619.png">
-<img width="310" alt="Schermafbeelding 2022-03-28 om 11 56 21" src="https://user-images.githubusercontent.com/94360732/160374516-f311af9d-f97e-47c5-803e-07664c8cb9fd.png">
-<img width="294" alt="Schermafbeelding 2022-03-28 om 11 56 27" src="https://user-images.githubusercontent.com/94360732/160374537-6708b376-6dde-4ec3-b157-ad476a708df6.png">
-<img width="292" alt="Schermafbeelding 2022-03-28 om 11 56 34" src="https://user-images.githubusercontent.com/94360732/160374582-f95b18f5-98e8-4df5-95aa-e04975f73efb.png">
+<img width="173" alt="Schermafbeelding 2022-03-28 om 11 51 51" src="https://user-images.githubusercontent.com/94360732/160374462-980c0ac8-8b26-4137-8772-907738a8ece2.png">
+<img width="173" alt="Schermafbeelding 2022-03-28 om 11 56 14" src="https://user-images.githubusercontent.com/94360732/160374477-1fbac759-9535-4c9a-98f1-509bd62a8619.png">
+<img width="173" alt="Schermafbeelding 2022-03-28 om 11 56 21" src="https://user-images.githubusercontent.com/94360732/160374516-f311af9d-f97e-47c5-803e-07664c8cb9fd.png">
+<img width="173" alt="Schermafbeelding 2022-03-28 om 11 56 27" src="https://user-images.githubusercontent.com/94360732/160374537-6708b376-6dde-4ec3-b157-ad476a708df6.png">
+<img width="173" alt="Schermafbeelding 2022-03-28 om 11 56 34" src="https://user-images.githubusercontent.com/94360732/160374582-f95b18f5-98e8-4df5-95aa-e04975f73efb.png">
 
 
 
