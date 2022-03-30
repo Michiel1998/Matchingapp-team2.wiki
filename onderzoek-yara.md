@@ -41,6 +41,12 @@ Er zijn vele verschillende soorten preprocessors, maar de bekendste zijn: Sass, 
 
 ### Sass
 
+Sass is veruit de bekendste preprocessor. Sass (Syntactically Awesome Style Sheet) werd als eerste geïntroduceerd in 2006 en wordt daarom beschouwd als de pionier van CSS preprocessors. Sass wordt ook gebruikt in Bootrstrap 4, wat een van de meest gebruikte front-end frameworks in de wereld is en daarom ook bekend is in de IT wereld.
+
+Sass heeft op dit moment twee aparte syntaxen: Sass en SCSS. In de vroege jaren van Sass was er alleen die eerste van de twee syntaxen. Maar, het team was bezorgd dat deze syntax iets te ver afweek van de normale CSS Syntax en hebben daarom een nieuwe syntax bedacht, genaamd SCSS (Sassy CSS) die in de derde versie van Sass kwam. Bestanden kunnen of een .sass of een .scss extensie hebben. 
+
+Het grootste verschil tussen Sass en SCSS is dus de verschillende syntax: in SCSS wordt er gebruik gemaakt van `;` en `{}` in dezelfde manier als CSS. In Sass wordt er gebruik gemaakt van een `=` teken in plaats van een `:` om een waarde aan te geven. 
+
 ### {less}
 
 ### Stylus
