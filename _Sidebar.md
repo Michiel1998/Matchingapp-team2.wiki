@@ -20,5 +20,4 @@
 
 ## Logboek
 * [Progress](https://github.com/Michiel1998/Matchingapp-team2/wiki/progress)
-* [Meetings](https://github.com/Michiel1998/Matchingapp-team2/wiki/meetings)
 * [Feedback](https://github.com/Michiel1998/Matchingapp-team2/wiki/feedback)
