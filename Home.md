@@ -10,9 +10,9 @@ Deze wiki is geschreven door: Danian Marengo, Laiba Choudhry, Michiel Schipper &
 
 | Teamlid | Studentnummer |
 |---|---:|
-| Danian Marengo | 500 |
+| Danian Marengo | 500855324 |
 | Laiba Choudhry | 500842367 |
-| Michiel Schipper | 500 |
+| Michiel Schipper | 500855441 |
 | Yara Prins | 500769852 |
 
 Ons concept is "Kroeg!" een kroeg en café zoeker voor en door studenten in Amsterdam. Bij Kroeg! kan je opzoek naar jouw perfecte kroeg-match en zie je op een mooie en overzichtelijke plek hoe ze heten, waar ze zitten, wat de reviews zijn en kan je contact met ze opnemen.
