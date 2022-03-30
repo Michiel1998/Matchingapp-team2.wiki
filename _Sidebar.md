@@ -8,7 +8,6 @@
 
 ## Project
 * [Workflow](https://github.com/Michiel1998/Matchingapp-team2/wiki/workflow)
-* [Class Assignments](https://github.com/Michiel1998/Matchingapp-team2/wiki/class)
 * [Coding Agreements](https://github.com/Michiel1998/Matchingapp-team2/wiki/agreements)
 
 ## Research
