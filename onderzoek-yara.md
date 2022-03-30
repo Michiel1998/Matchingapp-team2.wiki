@@ -49,13 +49,29 @@ Het grootste verschil tussen Sass en SCSS is dus de verschillende syntax: in SCS
 
 ### {less}
 
+Less (Leaner Style Sheets) kwam in 2009 in beeld. Het werd beïnvloed door Sass, maar had zijn eigen invloed op het later geïntroduceerde SCSS-formaat (dit omdat Less oorspronkelijk gemaakt is met de bedoeling om zo veel mogelijk op pure CSS te lijken, in tegenstelling tot eerste syntax versie van Sass). Dit hield niet alleen in dat de learning curve om deze nieuwe taal te leren soepel was, maar je kon ook voorgeschreven CSS code in Less zetten en werd het als valide beschouwd.
+Less zelf is geschreven in JavaScript, wat ook het opzetten makkelijker maakt. 
+
+Less en Sass hebben veel functionaliteiten die op elkaar lijken. Ze kunnen allebei elementen nesten, importeren en kunnen alle twee gebruik maken van variabelen. Maar, in Less kan je ook variablen _hoisten_ en kan je een bepaalde componenten uit een kleur halen wat je niet met Sass zou kunnen (hue, saturation, luminocity & brightness). Aan de andere kant kan je met Sass `if` statements gebruiken en deze in selectors en property names zetten. De syntax van Sass heeft ook ternary operators en nesting collectors - en Less heeft dat niet.
+
+Ook een nadeel van Less is dat het het @ teken gebruikt om variabelen te declareren (in Sass gebruik je $), dit kan nadeelig zijn omdat je in CSS je ook het @ teken kan gebruiken voor keyframes en media queries en kan dus verwarrend over komen als je de code leest.
+
 ### Stylus
+
+In 2010 kwam er een andere CSS preprocessor op de markt genaamd Stylus. Stylus (ook al is het minder bekend en kleiner dan Sass of Less) is aantrekkelijke optie voor de personen die bekend zijn met Node.js. Dit, omdat Stylus geschreven is in Node.js en heeft ook handige built-in functions en mixins.
+
+Wat Stylus in de eerste plaats onderscheidt, is de flexibiliteit: `:` , `;` en `,` zijn allemaal optioneel. Verder heb je geen `{}` nodig om codeblokken te definiëren: in plaats van symbolen gebruikt Stylus daarvoor het inspringen van je code. Voor variabelen kan je het `$` teken gebruiken net als in Sass, maar je kan het ook weg laten.
+
+Hierdoor hoef je met Stylus minder code te schrijven. Maar, met deze flexibiliteit komt ook een nadeel. Omdat je geen duidelijke identifiers hebt, kan je code moeilijker te lezen en te begrijpen zijn (vooral in grotere projecten). 
 
 ### PostCSS (?)
 
+PostCSS kwam uit in 2013. Je kan qua syntax pure CSS gebruiken, of de syntax van bijvoorbeeld Sass, Less of Stylus. PostCSS is eigenlijk geen CSS Preprocessor. Het kan gebruikt worden als een preprocessor, postprocessor, en eigenlijk gewoon een processor van verschillende kanten die je helpt je code te optimaliseren en op te schonen, en voert verschillende andere taken uit. PostCSS is eigenlijk een API met de opties van verschillende versterkende JavaScript plugins er in te gebruiken. Met deze plug-ins kan je je CSS processen en kan je je eigen custum tools maken.
+
+
 ## Wat zijn bekende postprocessors?
 
-Er zijn vele verschillende soorten postprocessors, maar de bekendste zijn: Autoprefixer, Pixrem, Legaccsy, en PostCSS (huh? hier ook al? - ja, later meer over PostCSS)
+Er zijn vele verschillende soorten postprocessors, maar de bekendste zijn: Autoprefixer, Pixrem, Legaccsy, en PostCSS (huh? hier ook al? - ja, hier ook dus)
 
 ### Autoprefixer
 
@@ -67,15 +83,19 @@ Er zijn vele verschillende soorten postprocessors, maar de bekendste zijn: Autop
 
 ## Welke ga ik implementeren in ons project?
 
-In ons project ga ik de preprocessor Sass implementeren en ga ik kijken of ik ook Autoprefixer kan implementeren als dat lukt.
+In ons project ga ik de preprocessor Sass implementeren (en wellicht wil ik ook Autoprefixer bekijken).
 
 ## Waarom heb ik die uitgekozen?
 
+Sass is zoals ik al eerder zei, veruit de bekendste preprocessor. Het heeft fijne syntax (`.scss` dan, niet `.sass`), kan je mee nesten, maakt gebruik van variabelen, en maakt gebruik van calculations, if-else statements, en loops. Dit maakt Sass dus erg divers, en erg handig om mee te werken.
+
+Ook maakt Sass gebruik van partials, ofwel aparte sass bestanden met allemaal kleine stukjes code, die uiteindelijk omgezet worden (compiled) naar één groot css bestand. Dit zodat je niet voor elk apart sass bestand een HTTP request hoeft uit te voeren (één voor ieder bestand), maar hoef je er maar eentje te doen - het omgezette CSS bestand. Dit zorgt ervoor dat de betreffende website veel sneller wordt geladen en daarom heeft Sass dus ook een grote (positieve) invloed op de performance van websites.
+
 ## Hoe werkt [..]?
 
-## Zijn er veelvoorkomende dingen waar mensen tegenaanlopen bij deze pre/postprocessor?
+<!-- ## Zijn er veelvoorkomende dingen waar mensen tegenaanlopen bij deze pre/postprocessor? -->
 
-## Hoe is dit op te lossen?
+<!-- ## Hoe is dit op te lossen? -->
 
 ## Hoe heb ik het werken met deze pre/postprocessor ervaren?
 
