@@ -12,7 +12,23 @@ Voor het vak Back-End Development hebben wij onderzoek gedaan naar verschillende
 
 ## Wat zijn bekende preprocessors?
 
+### Sass
+
+### {less}
+
+### Stylus
+
+### PostCSS (?)
+
 ## Wat zijn bekende postprocessors?
+
+### Autoprefixer
+
+### Pixrem
+
+### Legaccsy
+
+### PostCSS
 
 ## Welke ga ik implementeren in ons project?
 
