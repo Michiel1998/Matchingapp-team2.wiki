@@ -4,13 +4,34 @@ Voor het vak Back-End Development hebben wij onderzoek gedaan naar verschillende
 
 ## Wat zijn Pre- en Postprocessors?
 
+Pre- en postprocessors zijn beide uitbreidingen op het 'vanilla' CSS. Ze helpen met het sneller en overzichtelijker coderen en bieden extra functionaliteiten aan die pure CSS niet kan.
+
 ### Preprocessor
+
+Preprocessors zijn programma's die hun eigen unieke syntax hebben (die wel lijkt op CSS) en waarbij je meer mee kan dan alleen pure CSS. Na het schrijven van deze code, wordt deze unieke syntax omgezet (compiled) naar normale CSS.
+
+Met preprocessors kan je een aantal extra dingen doen, zoals het werken met variabelen, nesten van elementen, loops, if/else statements, berekeningen, en houdt je code overzichtelijker door met partials te werken.
+
+Veel preprocessors hebben dezelfde functionaliteiten, maar hebben net wat andere syntax.
 
 ### Postprocessor
 
+Postprocessors baseren zich op pure CSS, waar ze daarna wat extra's aan toevoegen. Na het maken van je CSS code, maakt een postprocessor gebruik van herhaling/automatisering om zo je code beter en sneller te maken. 
+
+Bijvoorbeeld door het automatisch toevoegen van voorvoegsels, zodat je je nooit zorgen hoeft te maken of een bepaalde selector die je in je CSS code gebruikt wel op iedere browser werkt (dus ook oudere browsers * kuch * Internet Explorer * kuch * ) en dus een prefix nodig heeft of niet. 
+
 ### Belangrijkste verschillen
 
+Het belangrijkste verschil tussen pre- en postprocessors kan je eigenlijk al merken aan de naam. Een preprocessors gebeuren _voordat_ je pure CSS hebt, en postprocessors gebeuren _nadat_ je je pure CSS hebt.
+
+Eigenlijk is deze afbeelding een goed voorbeeld van wat ze precies zijn, niet CSS bestanden worden omgezet in een CSS bestand (preprocessor), en een CSS bestand wordt verder uitgebreid na het maken van je code (postprocessor)
+
+![afbeelding preprocessor - css - postprocessor](https://user-images.githubusercontent.com/27287809/160878136-d8ddd7c3-acfc-4467-be44-9d73a40c0c8a.png)
+
+
 ## Wat zijn bekende preprocessors?
+
+Er zijn vele verschillende soorten preprocessors, maar de bekendste zijn: Sass, {less}, Stylus en PostCSS (later meer over PostCSS)
 
 ### Sass
 
@@ -22,6 +43,8 @@ Voor het vak Back-End Development hebben wij onderzoek gedaan naar verschillende
 
 ## Wat zijn bekende postprocessors?
 
+Er zijn vele verschillende soorten postprocessors, maar de bekendste zijn: Autoprefixer, Pixrem, Legaccsy, en PostCSS (huh? hier ook al? - ja, later meer over PostCSS)
+
 ### Autoprefixer
 
 ### Pixrem
@@ -31,6 +54,8 @@ Voor het vak Back-End Development hebben wij onderzoek gedaan naar verschillende
 ### PostCSS
 
 ## Welke ga ik implementeren in ons project?
+
+In ons project ga ik de preprocessor Sass implementeren en ga ik kijken of ik ook Autoprefixer kan implementeren als dat lukt.
 
 ## Waarom heb ik die uitgekozen?
 
