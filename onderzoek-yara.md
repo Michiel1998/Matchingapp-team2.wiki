@@ -28,6 +28,11 @@ Eigenlijk is deze afbeelding een goed voorbeeld van wat ze precies zijn, niet CS
 
 ![afbeelding preprocessor - css - postprocessor](https://user-images.githubusercontent.com/27287809/160878136-d8ddd7c3-acfc-4467-be44-9d73a40c0c8a.png)
 
+>
+> Bron
+> ZG Nederland Zentica - CSS-postprocessors voor beginners: tips en bronnen. (z.d.). Zentica Global. Geraadpleegd op 30 maart 2022, van https://www.zentica-global.com/nl/zentica-blog/zie/css-postprocessors-voor-beginners-tips-en-bronnen-6073809e5e54a
+>
+
 
 ## Wat zijn bekende preprocessors?
 
