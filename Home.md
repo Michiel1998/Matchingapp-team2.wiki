@@ -5,6 +5,7 @@
 </p>
 
 Dit gaat een wiki zijn voor onze opdracht voor Project Tech van de opleiding Communication & Multimedia Design op de Hogeschool van Amsterdam.
+In deze wiki is ons proces te vinden hoe wij gekomen zijn op ons concept, is ons onderzoek te vinden, en houden wij iteraties van het concept, bronnen, en onze gekregen feedback bij.
 Deze wiki is geschreven door: Danian Marengo, Laiba Choudhry, Michiel Schipper & Yara Prins.
 
 Ons concept is "Kroeg!" een kroeg en café zoeker voor en door studenten in Amsterdam. Bij Kroeg! kan je opzoek naar jouw perfecte kroeg-match en zie je op een mooie en overzichtelijke plek hoe ze heten, waar ze zitten, wat de reviews zijn en kan je contact met ze opnemen.
