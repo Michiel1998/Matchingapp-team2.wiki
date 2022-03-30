@@ -11,7 +11,7 @@ Deze wiki is geschreven door: Danian Marengo, Laiba Choudhry, Michiel Schipper &
 | Teamlid | Studentnummer |
 |---|---:|
 | Danian Marengo | 500 |
-| Laiba Choudhry | 500 |
+| Laiba Choudhry | 500842367 |
 | Michiel Schipper | 500 |
 | Yara Prins | 500769852 |
 
