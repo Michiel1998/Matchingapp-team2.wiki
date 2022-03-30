@@ -1,4 +1,4 @@
-# Onderzoek Yara over Pre-processors and Post-processors
+# Onderzoek Yara over prerocessors and postprocessors
 
 Voor het vak Back-End Development hebben wij onderzoek gedaan naar verschillende onderwerpen. Een van die onderwerpen was onderzoek te doen naar _Pre-Processors_ en _Post-Processors_ , zoals Sass en PostCSS. Ik heb voor dit onderwerp gekozen omdat ik veel gehoord heb over Sass, en ik benieuwd was wat het precies was, hoe het werkte, en of het inderdaad zo'n toffe manier is om CSS te schrijven als dat ik gehoord heb.
 
