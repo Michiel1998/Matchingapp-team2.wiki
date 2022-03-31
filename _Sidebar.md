@@ -11,7 +11,7 @@
 * [Coding Agreements](https://github.com/Michiel1998/Matchingapp-team2/wiki/agreements)
 
 ## Research
-* [Onderzoek Danian - Security (helmet)](https://github.com/Michiel1998/Matchingapp-team2/wiki/onderzoek-danian)
+* [Onderzoek Danian - User Authentication (passport)](https://github.com/Michiel1998/Matchingapp-team2/wiki/onderzoek-danian)
 * [Onderzoek Laiba - Production (bundlers)](https://github.com/Michiel1998/Matchingapp-team2/wiki/onderzoek-laiba)
 * [Onderzoek Michiel - Database (mongoose)](https://github.com/Michiel1998/Matchingapp-team2/wiki/onderzoek-michiel)
 * [Onderzoek Yara - Pre/Post-Processors (Sass, PostCSS)](https://github.com/Michiel1998/Matchingapp-team2/wiki/onderzoek-yara)
