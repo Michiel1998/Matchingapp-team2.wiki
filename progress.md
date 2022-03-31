@@ -34,6 +34,14 @@ Op 24 en 25 maart ben ik aan de slag gegaan met het stijlen van de HTML. Dit heb
 
 ### Danian
 
+Week twee ging van start met een probleem. We hadden weliswaar een applicatie met functionaliteiten zonder stijling of een applicatie met stijling zonder functionaliteiten. In het weekend hadden we afgesproken om gezamenlijk te kijken naar de foutmelding die ontstond zodra de gebruiker een kroeg probeert toe te voegen aan de lijst met favorieten. Aangezien Michiel de functionaliteit had uitgewerkt leek het mij verstandig om er met hem doorheen te gaan in de hoop dat hij iets ziet wat ik over het hoofd zie. Na het een en ander uitgeprobeerd te hebben zag ik dat er in mijn code een spatie stond tussen /discover/ en <%= bar._id %> terwijl deze spatie niet in Michiel zijn code stond. Ondanks dat het ons sterk leek dat een spatie ervoor zou kunnen zorgen dat heel de functionaliteit instort heb ik de spatie ertussenuit gehaald en de Code opnieuw gestart. Na het verwijderen van die spatie werkte de functionaliteit weer, althans dat dachten we. 
+
+Er ontstond een nieuw probleem. Na het toevoegen van een kroeg aan je lijst met favorieten ververst de pagina, om er zo voor te zorgen dat de kroeg ook daadwerkelijk in je lijst met favorieten verschijnt. Na het verversen leek het alsof de gekoppelde stijling verdween. Na er met Sonja naar gekeken te hebben kwamen we erachter dat het kwam doordat we de verkeerde layout hadden aangegeven. 
+
+Op 29 maart ben ik verder gegaan met het toevoegen van stijling aan de profiel en bijbehorende pagina’s en heb ik mij na het voortgangsgesprek bezig gehouden met een aantal schoonheidsfoutjes binnen het ontwerp. Zo heb ik efficiënt een Active State toegevoegd aan onze navigatie met de volgende regel <% if (title === 'discover') { %>class="active" <% } %> Hierdoor wordt de class “active” toegevoegd aan het Anchor Element zodra de titel gelijk is aan de pagina waar de gebruiker zich op bevindt. 
+
+31 maart heb ik verder gekeken naar hoe je naast de naam van een cocktail ook de bijbehorende thumbnail kan weergeven, ben ik verdergegaan met het onderzoek naar passport en password hashing en heb ik mijn progressie gedocumenteerd. 
+
 ### Laiba
 
 ### Michiel
