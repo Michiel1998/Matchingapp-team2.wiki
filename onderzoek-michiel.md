@@ -1,6 +1,6 @@
 # Onderzoek Michiel over Mongoose
 
-# Mongoose makes it easier to interface with your database. By offering additional interface features like MongoDB validation, schema's and constructing better documents. It's an abstraction layer on top of MongoDB.
+Mongoose makes it easier to interface with your database. By offering additional interface features like MongoDB validation, schema's and constructing better documents. It's an abstraction layer on top of MongoDB.
 
 # Wat is Mongoose?
 Mongoose is een Object Data Modeling (ODM)library voor MongoDB en Node.js. Wat Mongoose doet is het managen van data en schema validatie. Het wordt gebruikt om data en code te vertalen en zo te kunnen doorgeven. 
