@@ -25,6 +25,7 @@ Op 24 en 25 maart ben ik aan de slag gegaan met het stijlen van de HTML. Dit heb
 ### Laiba
 
 ### Michiel
+Nadat we met ze vieren waren ingedeeld zijn we meteen gaan overleggen. Wat had wie al gedaan en met welk concept gingen we verder aan de slag. We vonden allemaal ons eigen concept erg leuk en interessant maar moesten ook kijken naar waar we al de meeste functionaliteiten voor hadden. Danian en ik hadden al een log in functie en ik was al een beetje bezig geweest met een like functie. In eerste instantie wilde we verder gaan met mijn huisgenoot zoek app. Aleen kwamen we er via Robert achter dat je dan vanuit twee verschillende gebruikers de app moest gaan maken. Dit was nog wel een vrij grote uitdaging voor 2 weken dus hebben we ons concept aangepast. We hebben een kroegen matching app bedacht, hierbij hoeft er maar vanuit 1 kant geliked te worden. Een kroeg hoeft jou namelijk niet terug te liken over het algemeen ;). Nadat het concept duidelijk was konden we aan de slag met het verdelen van de taken. 
 
 ### Yara
 
