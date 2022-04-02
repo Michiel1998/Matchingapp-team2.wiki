@@ -8,6 +8,11 @@
 * [Coding Agreements](https://github.com/Michiel1998/Matchingapp-team2/wiki/agreements)
 
 ## Research
+
+###Front–end
+* [Onderzoek Danian - Lazy Loading (improvement)](https://github.com/Michiel1998/Matchingapp-team2/wiki/onderzoek-danian)
+
+###Back–end
 * [Onderzoek Danian - User Authentication (passport)](https://github.com/Michiel1998/Matchingapp-team2/wiki/onderzoek-danian)
 * [Onderzoek Laiba - Production (bundlers)](https://github.com/Michiel1998/Matchingapp-team2/wiki/onderzoek-laiba)
 * [Onderzoek Michiel - Database (mongoose)](https://github.com/Michiel1998/Matchingapp-team2/wiki/onderzoek-michiel)
