@@ -9,6 +9,7 @@ Studenten komen op onze app, zoekend naar een leuke kroeg, café of bar die bij 
 Mocht de student een kroeg gevonden hebben, daar zijn, maar geen idee wat ze zouden willen bestellen, kunnen ze gebruik maken van onze "Cocktail Generator", die uit een selectie van cocktails, één willekeurige cocktail uitkiest voor je. Hij laat dan vervolgens je een plaatje van de cocktail zien met de naam en ingrediënten en deze kan de student laten zien bij de bar!
 
 ## Eindresultaat
+https://huisgenoot-matching.herokuapp.com/
 
 ## Conceptualisatie
 
