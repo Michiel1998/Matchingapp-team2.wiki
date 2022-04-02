@@ -170,7 +170,11 @@ Met Modules kan je een Sass bestand een naam geven beginnend met een `_`, (bijvo
 
 Er zit wel een verschil in gebruik met `@import` en `@use` & `@forward`. Sass wilt langzamerhand van `@import` af, aangezien CSS deze term ook in gebruik heeft en dit nogal verwarrend kan zijn. Met het gebruik van `@use` & `@forward` zou dit opgelost zijn. 
 
->>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
 
 Als je klaar bent met het schrijven van je Sass code, kan je in je terminal met de command `sass --watch <input directory>:<output directory>` , met de input directory als de directory waar je hoofd sass bestand staat, en de output directory de map waar je je CSS wilt hebben staan (als je de output leeglaat, dan komt de omgezette code in dezelfde map te staan als je Sass).
 
