@@ -153,7 +153,6 @@ body {
    font-size: 0.75rem;
   }
  }
-
 }
 ```
 
@@ -169,9 +168,27 @@ Sass heeft een oplossing voor dit probleem. Namelijk, Sass maakt gebruik van `mo
 
 Met Modules kan je een Sass bestand een naam geven beginnend met een `_`, (bijvoorbeeld `_variabelen.scss`), en deze kan je dan vervolgens weer inladen ( met `@import` of `@use` & `@forward` ) in je "hoofd Sass" bestand (zonder _ ). In dit hoofdbestand kan je al jouw modules inladen, en tijdens het omzetten (compilen) van je Sass naar CSS, bekijkt hij _alleen_ het hoofdbestand (of eigenlijk ieder bestand zonder een _ voor de naam). Zo hoef je, ondanks dat je meerdere modules dus inlaad in dat bestand, maar één keer te compilen en wordt er zo maar één CSS bestand aan gemaakt met al jouw code, en hoeft je browser dus maar één HTTP request te doen voor alle styling.
 
+Er zit wel een verschil in gebruik met `@import` en `@use` & `@forward`. Sass wilt langzamerhand van `@import` af, aangezien CSS deze term ook in gebruik heeft en dit nogal verwarrend kan zijn. Met het gebruik van `@use` & `@forward` zou dit opgelost zijn. 
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
 Als je klaar bent met het schrijven van je Sass code, kan je in je terminal met de command `sass --watch <input directory>:<output directory>` , met de input directory als de directory waar je hoofd sass bestand staat, en de output directory de map waar je je CSS wilt hebben staan (als je de output leeglaat, dan komt de omgezette code in dezelfde map te staan als je Sass).
 
-## Hoe heb ik het werken met deze pre/postprocessor ervaren?
+## Hoe heb ik het werken met Sass ervaren?
+
+Eigenlijk vond ik het erg prettig werken! Het is snel, duidelijk, en overzichtelijk doormiddel van het nesten en werken met de modules. Ik heb ook gewerkt met de variabelen, wat erg natuurlijk werkte voor mijn gevoel.
+
+Het enige waar ik tegenaan liep, was de modules importeren naar één Sass bestand en deze vervolgens te willen omzetten naar een CSS bestand. Ik kreeg namelijk steeds twee soorten foutmeldingen en ik wist in eerste instantie niet waarom ik deze foutmeldingen kreeg.
+
+Ik had namelijk een aantal modules aangemaakt, waaronder één module met al mijn algemene styling (variabelen, font geïmporteerd, en wat algemene styling voor de h1, h2, h3, p, etc. ).  Deze module wilde ik vervolgens gebruiken in mijn andere modules, en al die modules wilde ik vervolgens importeren in mijn hoofd Sass bestand.
+
+De eerste foutmelding die ik continu kreeg was de volgende:
+
+`public\css\sass\_general.scss 58:18 @import public\css\sass\main.scss 1:9 root stylesheet Error: Undefined variable.`
+
+De undefined variabelen was `$font`, terwijl ik die 10 regels daarboven in dat bestand die variabelen declareerde.
+
+Ik heb toen van alles geprobeerd om dit te verhelpen (ook hulp van Robert gehad hiermee), maar het lukte maar niet met het vinden van deze variabelen. Ik heb geprobeerd te wisselen met het gebruik van `@import` naar `@use` en `@forward` , maar dit werkte ook niet lekker.
 
 ## Zal ik het vaker gebruiken?
 
