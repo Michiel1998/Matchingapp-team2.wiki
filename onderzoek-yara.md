@@ -169,12 +169,11 @@ Sass heeft een oplossing voor dit probleem. Namelijk, Sass maakt gebruik van `mo
 Met Modules kan je een Sass bestand een naam geven beginnend met een `_`, (bijvoorbeeld `_variabelen.scss`), en deze kan je dan vervolgens weer inladen ( met `@import` of `@use` & `@forward` ) in je "hoofd Sass" bestand (zonder _ ). In dit hoofdbestand kan je al jouw modules inladen, en tijdens het omzetten (compilen) van je Sass naar CSS, bekijkt hij _alleen_ het hoofdbestand (of eigenlijk ieder bestand zonder een _ voor de naam). Zo hoef je, ondanks dat je meerdere modules dus inlaad in dat bestand, maar één keer te compilen en wordt er zo maar één CSS bestand aan gemaakt met al jouw code, en hoeft je browser dus maar één HTTP request te doen voor alle styling.
 
 Er zit wel een verschil in gebruik met `@import` en `@use` & `@forward`. Sass wilt langzamerhand van `@import` af, aangezien CSS deze term ook in gebruik heeft en dit nogal verwarrend kan zijn. Met het gebruik van `@use` & `@forward` zou dit opgelost zijn. 
+Een van de verschillen tussen import en use + forward is het gebruiken van variabelen. Met import, kan je je variabelen "gewoon" declareren als $variabelen. Maar, met `@use` , moet je voor het $ teken, nog de naam van de module zetten waar die variabelen vandaan komt. 
 
-<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
-<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
-<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
-<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
-<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Bijvoorbeeld: Je hebt een module genaamd `_styling`, waar je al jouw variabelen voor je styling (zeg bijv kleuren) in voegt. Vervolgens wil je die gebruiken in een andere module, waarbij je bovenaan zet `@use "<module>";` , en dan vervolgens waar je dan die variabelen wilt gebruiken zet je dan neer `background-color: styling.$kleur;`.
+
+Een ander verschil tussen import en use + forward is dat met import je dingen kan inladen en ergens anders heen kan sturen, maar met use en forward kan alleen use iets inladen, en vervolgens kan je met forward zeggen ik wil dit alleen ergens anders heen versturen (om bijvoorbeeld te compilen).
 
 Als je klaar bent met het schrijven van je Sass code, kan je in je terminal met de command `sass --watch <input directory>:<output directory>` , met de input directory als de directory waar je hoofd sass bestand staat, en de output directory de map waar je je CSS wilt hebben staan (als je de output leeglaat, dan komt de omgezette code in dezelfde map te staan als je Sass).
 
@@ -192,8 +191,22 @@ De eerste foutmelding die ik continu kreeg was de volgende:
 
 De undefined variabelen was `$font`, terwijl ik die 10 regels daarboven in dat bestand die variabelen declareerde.
 
-Ik heb toen van alles geprobeerd om dit te verhelpen (ook hulp van Robert gehad hiermee), maar het lukte maar niet met het vinden van deze variabelen. Ik heb geprobeerd te wisselen met het gebruik van `@import` naar `@use` en `@forward` , maar dit werkte ook niet lekker.
+Ik heb toen van alles geprobeerd om dit te verhelpen (ook hulp van Robert gehad hiermee), maar het lukte maar niet met het vinden van deze variabelen. Ik heb geprobeerd te wisselen met het gebruik van `@import` naar `@use` en `@forward` , maar dit werkte ook niet lekker. Met use en forward pakte steeds maar niet de variabelen die ik gedeclareerd had in een module genaamd `_algemeen.scss`, en met import kreeg ik steeds de foutmelding `Can't find stylesheet to import`, ofwel hij kon mijn hele bestand niet eens vinden.
 
+Na veel onderzoek gedaan te hebben en het echt niet lukte, had ik dus de hulp van Robert ingeschakeld. Dit ging ook nog niet helemaal lekker, maar hij gaf mij wel de tip om wellicht eerst klein te beginnen (met een test bestand zeg maar), en dan vervolgens zo te kijken voor het moment waar het fout ging.
+
+Dit was ik toen gaan doen, en kwam er achter dat het declareren en gebruiken van een variabelen in hetzelfde bestand gewoon kon, die kon hij gewoon importeren, maar zodra ik eerst een variabelen declareerde in een aparte module, deze in een andere module willen inladen en die vervolgens willen compilen, ging het fout.
+
+Dus, ben ik klein begonnen met het wisselen tussen @use en @import, en kreeg op een gegeven moment een andere foutmelding die wel klopte. Hij gaf namelijk aan dat hij een variabelen niet kon vinden (wat klopte, want ik had de naam daarvan aangepast en was vergeten dit te veranderen in mijn bestanden), en langzamerhand begon het goed te gaan.
+
+Wat ik heb gedaan om die stap verder te komen, op aanraden van Robert heb ik al mijn variabelen in een aparte module gezet in plaats van mijn algemene module (waar ik ze declareer en gebruik). Vervolgens besefte ik me, dat al mijn variabelen eerst custom properties waren voor CSS, en die custom properties moeten gedefinieerd worden in het `:root` element, maar de variabelen van Sass niet. Dus, ik heb al mijn variabelen declaraties uit de root gehaald en gewoon direct er in gezet. Vervolgens heb ik in al mijn bestanden waar ik die variabelen gebruik bovenaan `@import "variabelen";` gezet, en vervolgens in mijn hoofd Sass bestand ("main.scss"), al deze modules (inclusief mijn variabelen module) geïmporteerd met @import. 
+
+Na deze stappen kreeg ik dus de juiste foutmeldingen te zien, omdat ik namen en waardes had veranderd, was ik ook vergeten om bij alle plekken waar ik de variabelen gebruikt heb, de `<module>.` weg te halen voor het $ teken. Toen dit eenmaal opgelost was deed hij het!
+
+Ik denk dus dat het hem lag aan dat ik mijn variabelen gedeclareerd had in een `:root` element, in plaats van direct in de code, en wellicht dat het ook lag aan dat ik mijn variabelen in een apart bestand moest hebben.
+ 
 ## Zal ik het vaker gebruiken?
 
-## Laatste opmerkingen
+Zeker! Ik vind het erg prettig werken (ook al was het dus even zoeken naar hoe je precies één bestand maakt van aparte modules, maar naast de hoofdpijn van dat probleem oplossen, vond ik het erg prettig werken! Ik heb nog niet alles geprobeerd wat je met Sass kan, bijvoorbeeld Mixins of Extends of iets, maar ik ga daar later zeker nog meer onderzoek naar doen en wil dit ook gaan gebruiken in de toekomst.
+
+Het werkt erg natuurlijk, zo voelt het tenminste, en ik kan Sass ook zeker aanraden om te gebruiken.
