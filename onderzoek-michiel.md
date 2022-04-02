@@ -39,7 +39,13 @@ Mongoose is een Object Data Modeling (ODM)library voor MongoDB en Node.js. Wat M
 Hierboven is gevisualiseerd hoe het object mapping gaat tussen Node.js en MongoDB via Mongoose
 
 ## Validation
-
+Net als andere frameworks maakt Mongoose gebruik van validatie voor je de data naar de database stuurt. 
+Data validatie is belangrijk om er voor te zorgen dat "slechte" data niet in je applicatie terecht komt. 
+Deze data validatie gaat automatisch wanneer data wordt aaangesproken(Verstuurd,opgeghaald, opgeslagen, verwijdert)
+Deze validatie heb je niet als je geen mongoose gebruikt. De validators van Mongoose zijn makkelijk te configureren, een developer kan altijd extra opties aan properties meegeven die gevalideert moeten worden.  
+Hier zijn een paar voorbeelden van validators in Mongoose:
+<img width="560" alt="Screenshot 2022-04-02 at 16 47 04" src="https://user-images.githubusercontent.com/47413780/161388583-eebc974e-ee95-4857-86ac-8ab30ca22b06.png">
+<img width="608" alt="Screenshot 2022-04-02 at 16 47 19" src="https://user-images.githubusercontent.com/47413780/161388595-48b6d3b3-d813-42c9-bd96-1804016d2e54.png">
 
 
 ## Schema 
@@ -53,6 +59,7 @@ Een model beschrijft een programmeer interface voor het communiceren met de data
 Dus een schema beantwoord met "Hoe zal de data in deze collectie eruit zien?" en het model geeft dan antwoord met "Zijn er enkele records die deze query matchen" of "voeg toe aan deze database"
 
 ## Hoe ik gebruik heb gemaakt van Schema's
+Zoals je kan zien zorgt Mongoose ervoor dat ik makkelijk en flexibel schemas kan maken met veel verschillende combibaties. Met deze combinaties kan je zien hoe de data wordt georganiseerd. 
 <img width="974" alt="Screenshot 2022-04-01 at 12 47 30" src="https://user-images.githubusercontent.com/47413780/161249151-9ee70744-85bc-47e5-91a1-50e77b011161.png">
 <img width="649" alt="Screenshot 2022-04-01 at 12 48 05" src="https://user-images.githubusercontent.com/47413780/161249218-739696e3-b51d-48e1-96cf-67bfce2397c2.png">
 <img width="453" alt="Screenshot 2022-04-01 at 12 48 26" src="https://user-images.githubusercontent.com/47413780/161249270-fc3d2cf8-1e2a-4ba1-881f-c7279edc74fc.png">
@@ -61,3 +68,4 @@ Dus een schema beantwoord met "Hoe zal de data in deze collectie eruit zien?" en
 ## Bronnen
 https://code.tutsplus.com/articles/an-introduction-to-mongoose-for-mongodb-and-nodejs--cms-29527
 https://mongoosejs.com/docs/models.html
+https://vegibit.com/mongoose-validation-examples/
