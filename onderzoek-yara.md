@@ -34,10 +34,9 @@ Eigenlijk is deze afbeelding een goed voorbeeld van wat ze precies zijn, niet CS
 > Baumgartner, S. (2018, 12 mei). Deconfusing Pre- and Post-processing - Stefan Baumgartner. Medium. Geraadpleegd op 30 maart 2022, van https://medium.com/@ddprrt/deconfusing-pre-and-post-processing-d68e3bd078a3
 >
 
+## Voorbeelden van preproceesors
 
-## Wat zijn bekende preprocessors?
-
-Er zijn vele verschillende soorten preprocessors, maar de bekendste zijn: Sass, {less}, Stylus en PostCSS (later meer over PostCSS)
+Er zijn vele verschillende soorten preprocessors, onder andere: Sass, {less}, Stylus en PostCSS (later meer over PostCSS)
 
 ### Sass
 
@@ -69,9 +68,9 @@ Hierdoor hoef je met Stylus minder code te schrijven. Maar, met deze flexibilite
 PostCSS kwam uit in 2013. Je kan qua syntax pure CSS gebruiken, of de syntax van bijvoorbeeld Sass, Less of Stylus. PostCSS is eigenlijk geen CSS Preprocessor. Het kan gebruikt worden als een preprocessor, postprocessor, en eigenlijk gewoon een processor van verschillende kanten die je helpt je code te optimaliseren en op te schonen, en voert verschillende andere taken uit. PostCSS is eigenlijk een API met de opties van verschillende versterkende JavaScript plugins er in te gebruiken. Met deze plug-ins kan je je CSS processen en kan je je eigen custum tools maken.
 
 
-## Wat zijn bekende postprocessors?
+## Voorbeelden van postprocessors
 
-Er zijn vele verschillende soorten postprocessors, maar de bekendste zijn: Autoprefixer, Pixrem, Legaccsy, en PostCSS (huh? hier ook al? - ja, hier ook dus)
+Er zijn vele verschillende soorten postprocessors, onder andere: Autoprefixer, Pixrem, en PostCSS (huh? hier ook al? - ja, hier ook dus)
 
 ### PostCSS
 
@@ -83,17 +82,23 @@ Autoprefixer is dus een plug-in voor PostCSS, maar is op zichzelf een postproces
 
 ### Pixrem
 
-### Legaccsy
+Als je gebruik maakt van de `rem` waarde in je code, kan je problemen krijgen met compatibiliteit in oudere browsers. 
+Met de plugin van Pixrem, kan je in je code gewoon werken met rem, en wordt het omgezet erbij gezet in `px` (het voegt dus een zogenaamde fallback toe aan je code). 
 
-## Welke ga ik implementeren in ons project?
+zoals: 
 
-In ons project ga ik de preprocessor Sass implementeren.
+```
+.wrapper {
+  margin-top: 24px;
+  margin-top: 1.5rem;
+}
+```
 
-## Waarom heb ik die uitgekozen?
+## Welke ga ik implementeren in ons project en waarom?
 
-Sass is zoals ik al eerder zei, veruit de bekendste preprocessor. Het heeft fijne syntax (`.scss` dan, niet `.sass`), kan je mee nesten, maakt gebruik van variabelen, en maakt gebruik van calculations, if-else statements, en loops. Dit maakt Sass dus erg divers, en erg handig om mee te werken.
+In ons project ga ik de preprocessor Sass implementeren, dit omdat zoals ik al eerder zei, Sass veruit de bekendste preprocessor is. Het heeft een fijne syntax (`.scss` dan, niet `.sass`), kan je mee nesten, maakt gebruik van variabelen, en maakt gebruik van calculations, if-else statements, en loops. Dit maakt Sass dus erg divers, en erg handig om mee te werken.
 
-Ook maakt Sass gebruik van partials, ofwel aparte sass bestanden met allemaal kleine stukjes code, die uiteindelijk omgezet worden (compiled) naar één groot css bestand. Dit zodat je niet voor elk apart sass bestand een HTTP request hoeft uit te voeren (één voor ieder bestand), maar hoef je er maar eentje te doen - het omgezette CSS bestand. Dit zorgt ervoor dat de betreffende website veel sneller wordt geladen en daarom heeft Sass dus ook een grote (positieve) invloed op de performance van websites.
+Ook maakt Sass gebruik van partials, ofwel aparte Sass bestanden met allemaal kleine stukjes code, die uiteindelijk omgezet worden (compiled) naar één groot CSS bestand. Dit zodat je niet voor elk apart Sass bestand een HTTP Requests hoeft uit te voeren (één voor ieder bestand), maar hoef je er maar eentje te doen - het omgezette CSS bestand. Dit zorgt ervoor dat de betreffende website veel sneller wordt geladen en daarom heeft Sass dus ook een grote (positieve) invloed op de performance van websites.
 
 ## Hoe werkt Sass?
 
