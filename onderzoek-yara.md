@@ -87,7 +87,7 @@ Autoprefixer is dus een plug-in voor PostCSS, maar is op zichzelf een postproces
 
 ## Welke ga ik implementeren in ons project?
 
-In ons project ga ik de preprocessor Sass implementeren (en wellicht wil ik ook Autoprefixer bekijken).
+In ons project ga ik de preprocessor Sass implementeren.
 
 ## Waarom heb ik die uitgekozen?
 
@@ -95,11 +95,7 @@ Sass is zoals ik al eerder zei, veruit de bekendste preprocessor. Het heeft fijn
 
 Ook maakt Sass gebruik van partials, ofwel aparte sass bestanden met allemaal kleine stukjes code, die uiteindelijk omgezet worden (compiled) naar één groot css bestand. Dit zodat je niet voor elk apart sass bestand een HTTP request hoeft uit te voeren (één voor ieder bestand), maar hoef je er maar eentje te doen - het omgezette CSS bestand. Dit zorgt ervoor dat de betreffende website veel sneller wordt geladen en daarom heeft Sass dus ook een grote (positieve) invloed op de performance van websites.
 
-## Hoe werkt [..]?
-
-<!-- ## Zijn er veelvoorkomende dingen waar mensen tegenaanlopen bij deze pre/postprocessor? -->
-
-<!-- ## Hoe is dit op te lossen? -->
+## Hoe werkt Sass?
 
 ## Hoe heb ik het werken met deze pre/postprocessor ervaren?
 
