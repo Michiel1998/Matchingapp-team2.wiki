@@ -77,6 +77,9 @@ Zoals je kan zien zorgt Mongoose ervoor dat ik makkelijk en flexibel schemas kan
 <img width="453" alt="Screenshot 2022-04-01 at 12 48 26" src="https://user-images.githubusercontent.com/47413780/161249270-fc3d2cf8-1e2a-4ba1-881f-c7279edc74fc.png">
 <img width="500" alt="Screenshot 2022-04-01 at 12 48 38" src="https://user-images.githubusercontent.com/47413780/161249293-0d8ed11a-2394-46ad-89cd-5fd04e398ea0.png">
 
+## Hoe was het werken met Mongoose?
+Ik vond Mongoose erg prettig werken, het was ten eerste duidelijk hoe een schema er uit moest zien en het wat er makkelijk om iets aan te passen. Er was erg veel te vinden op het internet over hoe je Mongoose het beste kon gebruiken. In de toekomst zou ik Mongoose eventueel ook gebruiken. De ingebouwde validatie zorgt ook echt voor een verbetering van je applicatie. 
+
 ## Bronnen
 https://code.tutsplus.com/articles/an-introduction-to-mongoose-for-mongodb-and-nodejs--cms-29527
 https://mongoosejs.com/docs/models.html
