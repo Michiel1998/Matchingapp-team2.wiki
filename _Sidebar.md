@@ -10,7 +10,7 @@
 ## Research
 
 ### Front–end
-* [Onderzoek Danian - Lazy Loading (improvement)](https://github.com/Michiel1998/Matchingapp-team2/wiki/onderzoek-danian)
+* [Onderzoek Danian - Lazy Loading (improvement)](https://github.com/Michiel1998/Matchingapp-team2/wiki/Lazy-Loading)
 
 ### Back–end
 * [Onderzoek Danian - User Authentication (passport)](https://github.com/Michiel1998/Matchingapp-team2/wiki/onderzoek-danian)
