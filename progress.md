@@ -29,11 +29,6 @@ Nadat we met ze vieren waren ingedeeld zijn we meteen gaan overleggen. Wat had w
 
 Yara en Laiba zijn aan de slag gegaan met de wiki en het design van onze app in Adobe XD. Ze kwamen al erg snel met een gaaf design dat helemaal paste bij onze kroeg app. Ik heb de basis van Danian genomen en ben daar verder mee gegaan om de like functie te maken en toe te voegen. De like functie maken was nog erg lastig en ben ik wel even mee bezig geweest. Ik ben begonnen met het inladen van kroegen in Amsterdam dit heb ik gedaan middels een tool genaamd Phantom buster met deze tool kan je gemakkelijk informatie van google af scrapen. Nadat ik alle informatie had heb ik deze informatie overgezet naar een json bestand. Vervolgens kon ik dit gaan inladen in de database. Om dit goed te kunnen laten zie aan de gebruiker heb ik gebruik gemaakt van Mongoose schema's hierdoor kan je eenvoudig data op een bepaalde manier inladen. Nadat ik dit voor elkaar had gekregen kon ik beginnen met de like functie. Hierbij moest ik een kroeg op kunnen slaan in de gelikte kroegen. Dit heb ik gedaan middels een extra tak in de databse die Liked-kroegen heet. Zodra je in discover op het hartje van een kroeg klikt wordt deze dus bij Liked-kroegen toegevoegd. Ik liep echter nog tegen een paar problemen aan namelijk een duplicate key error. Een kroeg werd toegevoegd maar als je de pagina herlaade werd hij nog een een keer toegevoegd en kwam hij er dus dubbel in en dit werkte niet. Na dat ik met en if statement had gezorgd dat een kroeg die er al in stond er niet nog een keer in kwam was het opgelost. 
 
-Omdat ik alleen aan de back end had gewerkt was er geen css en zag de app er natuurlijk helemaal niet uit. Gelukkig hadden Yara en Laiba een mooi design gemaakt in Adobe XD. Hier kon Danian vervolgens mee aan de slag in html en css. Nadat Danian alle html en css had gedaan zag de app er al echt goed uit! We wilden alleen nog een aantal functies toevoegen. Ik had in mijn individuele opdracht een random cocktail generator API gebruikt die nu erg goed paste bij deze app. Deze ben ik in de les samen met Danian gaan toevoegen. Dit kregen we redelijk snel voor elkaar. Echter was deze API alleen voor tekst en was zonder plaatje gelukkig heeft Danian dit snel voor elkaar gekregen en was deze extra functionaliteit compleet. 
-
-Onze app begon al er behoorlijk af uit te zien alleen wilde we nog 1 functionaliteit toevoegen. Dit was het disliken. Een functionaliteit die er handig is om te hebben in dit soort apps. We hadden als team besloten dat Laiba deze funtionaliteit ging maken. Dit is ook erg lastig om te maken maar na wat hulp van de leraren kreeg ze dit erg goed voor elkaar. Nu had onze app alle functionliteiten die we nodig hadden en konden we gaan focussen om het verbeteren va onze code. 
-
-
 ### Yara
 
 ## Week 2
@@ -53,5 +48,13 @@ Op 29 maart ben ik verder gegaan met het toevoegen van stijling aan de profiel e
 ### Laiba
 
 ### Michiel
+
+Omdat ik alleen aan de back end had gewerkt was er geen css en zag de app er natuurlijk helemaal niet uit. Gelukkig hadden Yara en Laiba een mooi design gemaakt in Adobe XD. Hier kon Danian vervolgens mee aan de slag in html en css. Nadat Danian alle html en css had gedaan zag de app er al echt goed uit! We wilden alleen nog een aantal functies toevoegen. Ik had in mijn individuele opdracht een random cocktail generator API gebruikt die nu erg goed paste bij deze app. Deze ben ik in de les samen met Danian gaan toevoegen. Dit kregen we redelijk snel voor elkaar. Echter was deze API alleen voor tekst en was zonder plaatje gelukkig heeft Danian dit snel voor elkaar gekregen en was deze extra functionaliteit compleet.
+
+Onze app begon al er behoorlijk af uit te zien alleen wilde we nog 1 functionaliteit toevoegen. Dit was het disliken. Een functionaliteit die er handig is om te hebben in dit soort apps. We hadden als team besloten dat Laiba deze funtionaliteit ging maken. Dit is ook erg lastig om te maken maar na wat hulp van de leraren kreeg ze dit erg goed voor elkaar. Nu had onze app alle functionliteiten die we nodig hadden en konden we gaan focussen om het verbeteren va onze code.
+
+We hebben vrijdag met ze alle samen gewerkt om de app helemaal in orde te krijgen. Er ware nog een aantal dingen die niet helemaal goed gingen of verbeterd konden worden. We hebben hierbij gebruikt gemaakt van meerdere branches om elke verbetering in te maken. Als laatste pushen we naar de develop branch om te kijken of alles blijft werken. Als dit allemaal goed gaat konden we naar de main branch pushen. Laiba kreeg door middel van hulp op school het voor elkaar om onze app live te zetten op Heroku. Dit was de laatste stap in ons process. Nu gaan we nog aan de slag om onze wiki te verbeteren en nog wat exta onderzoek doen. 
+
+
 
 ### Yara
