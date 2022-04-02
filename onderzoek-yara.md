@@ -31,7 +31,7 @@ Eigenlijk is deze afbeelding een goed voorbeeld van wat ze precies zijn, niet CS
 >
 > Bron
 >
-> ZG Nederland Zentica - CSS-postprocessors voor beginners: tips en bronnen. (z.d.). Zentica Global. Geraadpleegd op 30 maart 2022, van https://www.zentica-global.com/nl/zentica-blog/zie/css-postprocessors-voor-beginners-tips-en-bronnen-6073809e5e54a
+> Baumgartner, S. (2018, 12 mei). Deconfusing Pre- and Post-processing - Stefan Baumgartner. Medium. Geraadpleegd op 30 maart 2022, van https://medium.com/@ddprrt/deconfusing-pre-and-post-processing-d68e3bd078a3
 >
 
 
@@ -73,13 +73,17 @@ PostCSS kwam uit in 2013. Je kan qua syntax pure CSS gebruiken, of de syntax van
 
 Er zijn vele verschillende soorten postprocessors, maar de bekendste zijn: Autoprefixer, Pixrem, Legaccsy, en PostCSS (huh? hier ook al? - ja, hier ook dus)
 
+### PostCSS
+
+Zoals al eerder gezegd is (ondanks de naam) PostCSS niet een werkelijke postprocessor (of preprocessor) maar gewoon _een processor_. Deze processor is een versterking op CSS, die nog sterker gemaakt kan worden door de verschillende plug-ins die PostCSS ondersteund, zoals Autoprefixer.
+
 ### Autoprefixer
+
+Autoprefixer is dus een plug-in voor PostCSS, maar is op zichzelf een postprocessor, aangezien deze iets (automatisch) toevoegt aan al bestaande CSS. Met Autoprefixer kan je je code normaal volgens W3C richtlijnen schrijven en voegt de postprocessor achteraf automatisch alle prefixes voor die code indien nodig. Zo hoef je nooit rekening te houden met of je code wel bruikbaar is op andere browsers of iets dergelijks, want de prefix van bijvoorbeeld `-webkit-` & `-ms-` worden toegevoegd. Ook houdt Autoprefixer rekening met oudere versies van browsers.
 
 ### Pixrem
 
 ### Legaccsy
-
-### PostCSS
 
 ## Welke ga ik implementeren in ons project?
 
