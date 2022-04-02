@@ -1,13 +1,10 @@
-## Concept
+## Project
 * [Ideas & Concept](https://github.com/Michiel1998/Matchingapp-team2/wiki/ideas-concepts)
 * [Job Stories](https://github.com/Michiel1998/Matchingapp-team2/wiki/jobstories)
 * [Requirements](https://github.com/Michiel1998/Matchingapp-team2/wiki/requirement)
 * [Wireframes & Flow](https://github.com/Michiel1998/Matchingapp-team2/wiki/wireflow)
 * [Interface](https://github.com/Michiel1998/Matchingapp-team2/wiki/interface)
 * [Design & Styling](https://github.com/Michiel1998/Matchingapp-team2/wiki/design)
-
-## Project
-* [Workflow](https://github.com/Michiel1998/Matchingapp-team2/wiki/workflow)
 * [Coding Agreements](https://github.com/Michiel1998/Matchingapp-team2/wiki/agreements)
 
 ## Research
