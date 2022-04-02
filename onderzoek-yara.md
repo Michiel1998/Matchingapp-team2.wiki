@@ -29,7 +29,7 @@ Eigenlijk is deze afbeelding een goed voorbeeld van wat ze precies zijn, niet CS
 ![afbeelding preprocessor - css - postprocessor](https://user-images.githubusercontent.com/27287809/160878136-d8ddd7c3-acfc-4467-be44-9d73a40c0c8a.png)
 
 >
-> Bron
+> Bron afbeelding
 >
 > Baumgartner, S. (2018, 12 mei). Deconfusing Pre- and Post-processing - Stefan Baumgartner. Medium. Geraadpleegd op 30 maart 2022, van https://medium.com/@ddprrt/deconfusing-pre-and-post-processing-d68e3bd078a3
 >
@@ -101,6 +101,75 @@ In ons project ga ik de preprocessor Sass implementeren, dit omdat zoals ik al e
 Ook maakt Sass gebruik van partials, ofwel aparte Sass bestanden met allemaal kleine stukjes code, die uiteindelijk omgezet worden (compiled) naar één groot CSS bestand. Dit zodat je niet voor elk apart Sass bestand een HTTP Requests hoeft uit te voeren (één voor ieder bestand), maar hoef je er maar eentje te doen - het omgezette CSS bestand. Dit zorgt ervoor dat de betreffende website veel sneller wordt geladen en daarom heeft Sass dus ook een grote (positieve) invloed op de performance van websites.
 
 ## Hoe werkt Sass?
+
+Zoals eerder beschreven heeft Sass twee soorten syntaxen die je kan gebruiken. Ik ga me bij dit stuk richten op de `.scss` versie van Sass, aangezien dit ook de versie is die ik uiteindelijk geïmplementeerd heb in ons project.
+
+Je hebt verschillende manieren om Sass te kunnen gebruiken, zoals bijvoorbeeld via `npm` of via een extensie van je code editor (Visual Studio Code in mijn geval).
+
+Je kan Sass installeren via je terminal met `npm`, via het command `npm install --save-dev sass` . In dit geval sla ik Sass op als Dev Dependency, aangezien je Sass alleen maar gebruikt in je Development fase, en daarna niet meer (het wordt namelijk omgezet in normale CSS als je klaar bent met je code).
+
+Na het installeren van Sass, kan je óf een nieuw bestand aanmaken met de extensie `.scss`, of je kan al bestaande `.css` bestanden omzetten naar een `.scss` bestand. Je ziet dan vanzelf het icoontje van je bestand veranderen van CSS naar Sass.
+
+Na het omzetten (of aanmaken) van je bestand, kan je aan de slag met het schrijven van Sass.
+
+Met de `.scss` syntax van Sass kan je gewoon CSS code schrijven zoals je gewend bent, maar met een paar extra dingen. Je kan bijvoorbeeld je code in elkaar nesten. Zo ga je van bijvoorbeeld
+
+```
+body {
+ background-color: #000;
+}
+
+body h1 {
+ color: red;
+ font-size: 1.4rem;
+}
+
+body p { 
+ color: #fff;
+ font-size: 0.8rem;
+}
+
+body p span {
+ font-sizes: 0.75rem;
+}
+```
+
+naar
+
+```
+body {
+ background-color: #000;
+
+ h1 {
+  color: red;
+  font-size: 1.4rem;
+ }
+ 
+ p {
+  color: fff;
+  font-size: 0.8rem;
+
+  span {
+   font-size: 0.75rem;
+  }
+ }
+
+}
+```
+
+Het nesten maakt het schrijven van je code, erg overzichtelijk en neemt een stuk minder regels in (en dus een minder groot bestand om te lezen).
+
+Nog een extra toevoeging van Sass is variabelen kunnen maken. Ja, er bestaat (nu) een soort gelijk iets in CSS met de custom properties, maar de Sass variabelen zijn er al een stuk langer. Er is ook nog een ander voordeel aan deze Sass variabelen, namelijk met het omzetten van Sass naar CSS, worden deze variabelen omgezet naar hun waarde in standaard CSS, terwijl in CSS Custom Properties, het altijd gelezen zal worden als de naam van de custom variabelen met de waarde die daar aan vast zit.
+
+Ook kan je met Sass calculations maken, en kan je `if-else` statements gebruiken, werken met functions (met Mixins bijvoorbeeld, waar je als een soort function, één of meer variabelen meegeeft, en deze later kan hergebruiken in andere stukken van je code). 
+
+Vaak worden CSS bestanden snel nogal erg lang en groot. Hierdoor duurt het langer om alles te vinden in je code, maar duurt het ook langer om deze code uiteindelijk te lezen / in te laden. Veel maken daarom al gebruik van aparte CSS stylesheets, met allemaal een klein stukje code er in die ze dan allemaal linken in hun header. Een nadeel hiervan is dat met meerdere stylesheets, er meerder HTTP Requests wordt uitgevoerd en zal het dus langer duren voordat de pagina geladen wordt. 
+
+Sass heeft een oplossing voor dit probleem. Namelijk, Sass maakt gebruik van `modules`. Modules zijn een soort partials (dus in stukken gehakte Sass code), wat onzichtbaar gemaakt wordt tijdens het omzetten van je Sass bestanden naar je CSS bestand.
+
+Met Modules kan je een Sass bestand een naam geven beginnend met een `_`, (bijvoorbeeld `_variabelen.scss`), en deze kan je dan vervolgens weer inladen ( met `@import` of `@use` & `@forward` ) in je "hoofd Sass" bestand (zonder _ ). In dit hoofdbestand kan je al jouw modules inladen, en tijdens het omzetten (compilen) van je Sass naar CSS, bekijkt hij _alleen_ het hoofdbestand (of eigenlijk ieder bestand zonder een _ voor de naam). Zo hoef je, ondanks dat je meerdere modules dus inlaad in dat bestand, maar één keer te compilen en wordt er zo maar één CSS bestand aan gemaakt met al jouw code, en hoeft je browser dus maar één HTTP request te doen voor alle styling.
+
+Als je klaar bent met het schrijven van je Sass code, kan je in je terminal met de command `sass --watch <input directory>:<output directory>` , met de input directory als de directory waar je hoofd sass bestand staat, en de output directory de map waar je je CSS wilt hebben staan (als je de output leeglaat, dan komt de omgezette code in dezelfde map te staan als je Sass).
 
 ## Hoe heb ik het werken met deze pre/postprocessor ervaren?
 
