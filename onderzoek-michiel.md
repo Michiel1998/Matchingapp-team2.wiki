@@ -51,10 +51,21 @@ Hier zijn een paar voorbeelden van validators in Mongoose:
 
 ### Schema 
 Mongo zelf is schemaloos. Maar een Mongoose schema is een document data structuur. 
-In mongoose, een schema representateerd de structuur van een bepaald document, of wel helemaal of alleen een deel ervan. Het is een manier om de properties en values te bedrukken.
+In mongoose, representateerd een schema de structuur van een bepaald document, of wel helemaal of alleen een deel ervan. Het is een manier om de properties en values te bedrukken. 
+
+Schema's laten je niet lezen en schrijven vanuit MongoDB, daar worden models voor gebruikt. 
+Dit is wat ze wel doen:
+* Definiëren welke properties je document heeft zodat je dit op kan slaan in MongoDB
+* Definiëren van custom validatie
+* Het declareren van virtuals
+* Het declareren van Get en Set
+* definiëren van statics en methods
 
 ### Models 
 Een model beschrijft een programmeer interface voor het communiceren met de database (read, insert, update, etc)
+Een Mongoose model is gecompileerde versie van een schema dat direct de route geeft van een document in de MongoDB collectie.
+Een voorbeeld van een model is een document. Mongoose models zijn verantwoordelijk voor querying, creating, updating, en het verwijderen van  documenten uit de MongoDB database.
+
 
 ### Conclusie 
 Dus een schema beantwoord met "Hoe zal de data in deze collectie eruit zien?" en het model geeft dan antwoord met "Zijn er enkele records die deze query matchen" of "voeg toe aan deze database"
