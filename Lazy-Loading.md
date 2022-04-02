@@ -1,1 +1,11 @@
-:)
+# Het probleem
+
+..
+
+# Strategie
+
+..
+
+# Oplossing
+
+..
