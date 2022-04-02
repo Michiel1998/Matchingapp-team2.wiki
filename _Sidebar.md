@@ -11,6 +11,7 @@
 
 ### Front–end
 * [Onderzoek Danian - Lazy Loading (improvement)](https://github.com/Michiel1998/Matchingapp-team2/wiki/Lazy-Loading)
+* [Onderzoek Yara - Sass](https://github.com/Michiel1998/Matchingapp-team2/wiki/onderzoek-yara)
 
 ### Back–end
 * [Onderzoek Danian - User Authentication (passport)](https://github.com/Michiel1998/Matchingapp-team2/wiki/onderzoek-danian)
