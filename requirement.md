@@ -12,6 +12,8 @@ Aan de hand van de MoSCoW methode hebben wij de doelen en behoefte van de gebrui
 
 **Could have:**
 * Een drankjes generator
+* Kroegen weer kunnen verwijderen uit favorieten
+* Kroegen kunnen filteren
 
 **Would have:**
 * Review bij een kroeg kunnen plaatsen 
