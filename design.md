@@ -1,5 +1,9 @@
 # Design & Styling
 
+<p align="center">
+  <img width="300" height="150" src="https://user-images.githubusercontent.com/27287809/160905491-753c0ffb-1a07-4eff-8670-b5b6953de374.svg">
+</p>
+
 <img src="https://user-images.githubusercontent.com/27287809/160258087-418b1360-79d1-4278-b6ae-2e6ece34135c.jpg" width="400" align="right"/>
 Vervolgens zijn wij onderzoek gaan doen naar kleurgebruik, lettertypes, en andere styling en zijn hiermee verder gegaan met het designen van onze app.
 Bij het vragen aan wat studenten aan welke kleuren zij moesten denken bij het woord 'café' of 'kroeg', of bij het woord 'studentencafé', kwam hier uit dat de kleuren 'bruin', 'rood'', en 'groen' veel gekozen werd hiervoor. Ook 'pasteltinten' of 'warme kleuren' werden vaak genoemd.
