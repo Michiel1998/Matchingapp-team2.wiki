@@ -63,7 +63,7 @@ Wat Stylus in de eerste plaats onderscheidt, is de flexibiliteit: `:` , `;` en `
 
 Hierdoor hoef je met Stylus minder code te schrijven. Maar, met deze flexibiliteit komt ook een nadeel. Omdat je geen duidelijke identifiers hebt, kan je code moeilijker te lezen en te begrijpen zijn (vooral in grotere projecten). 
 
-### PostCSS (?)
+### PostCSS
 
 PostCSS kwam uit in 2013. Je kan qua syntax pure CSS gebruiken, of de syntax van bijvoorbeeld Sass, Less of Stylus. PostCSS is eigenlijk geen CSS Preprocessor. Het kan gebruikt worden als een preprocessor, postprocessor, en eigenlijk gewoon een processor van verschillende kanten die je helpt je code te optimaliseren en op te schonen, en voert verschillende andere taken uit. PostCSS is eigenlijk een API met de opties van verschillende versterkende JavaScript plugins er in te gebruiken. Met deze plug-ins kan je je CSS processen en kan je je eigen custum tools maken.
 
