@@ -36,6 +36,7 @@ Bijvoorbeeld, een data string type dat je de volgende opties geeft:
 # Wat is Mongoose?
 Mongoose is een Object Data Modeling (ODM)library voor MongoDB en Node.js. Wat Mongoose doet is het managen van data en schema validatie. Het wordt gebruikt om data en code te vertalen en zo te kunnen doorgeven. 
 <img width="746" alt="Screenshot 2022-04-01 at 12 22 28" src="https://user-images.githubusercontent.com/47413780/161245337-1c5f6447-fb8c-4cde-8a74-6b7c9004d03d.png">
+
 Hierboven is gevisualiseerd hoe het object mapping gaat tussen Node.js en MongoDB via Mongoose
 
 ## Validation
