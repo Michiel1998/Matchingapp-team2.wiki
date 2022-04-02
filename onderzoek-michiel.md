@@ -48,14 +48,14 @@ Hier zijn een paar voorbeelden van validators in Mongoose:
 <img width="608" alt="Screenshot 2022-04-02 at 16 47 19" src="https://user-images.githubusercontent.com/47413780/161388595-48b6d3b3-d813-42c9-bd96-1804016d2e54.png">
 
 
-## Schema 
+### Schema 
 Mongo zelf is schemaloos. Maar een Mongoose schema is een document data structuur. 
 In mongoose, een schema representateerd de structuur van een bepaald document, of wel helemaal of alleen een deel ervan. Het is een manier om de properties en values te bedrukken.
 
-## Models 
+### Models 
 Een model beschrijft een programmeer interface voor het communiceren met de database (read, insert, update, etc)
 
-## Conclusie 
+### Conclusie 
 Dus een schema beantwoord met "Hoe zal de data in deze collectie eruit zien?" en het model geeft dan antwoord met "Zijn er enkele records die deze query matchen" of "voeg toe aan deze database"
 
 ## Hoe ik gebruik heb gemaakt van Schema's
