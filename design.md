@@ -4,6 +4,15 @@
   <img width="300" height="150" src="https://user-images.githubusercontent.com/27287809/160905491-753c0ffb-1a07-4eff-8670-b5b6953de374.svg">
 </p>
 
+<img width="310" alt="Screenshot 2022-04-02 at 17 06 45" src="https://user-images.githubusercontent.com/47413780/161389368-559ccc51-b8a9-46f7-908d-f7d3e4f18aa4.png">
+
+<img width="357" alt="Screenshot 2022-04-02 at 17 07 14" src="https://user-images.githubusercontent.com/47413780/161389389-fa7bbcd0-ea66-4cf5-9006-03a713df6f11.png">
+
+<img width="312" alt="Screenshot 2022-04-02 at 17 08 08" src="https://user-images.githubusercontent.com/47413780/161389440-9cb5bc37-a94d-4dc7-bcea-f032453761e8.png">
+
+<img width="353" alt="Screenshot 2022-04-02 at 17 07 42" src="https://user-images.githubusercontent.com/47413780/161389416-83af2e87-5d82-4140-a031-94721cf97bbd.png">
+
+
 <img src="https://user-images.githubusercontent.com/27287809/160258087-418b1360-79d1-4278-b6ae-2e6ece34135c.jpg" width="400" align="right"/>
 Vervolgens zijn wij onderzoek gaan doen naar kleurgebruik, lettertypes, en andere styling en zijn hiermee verder gegaan met het designen van onze app.
 Bij het vragen aan wat studenten aan welke kleuren zij moesten denken bij het woord 'café' of 'kroeg', of bij het woord 'studentencafé', kwam hier uit dat de kleuren 'bruin', 'rood'', en 'groen' veel gekozen werd hiervoor. Ook 'pasteltinten' of 'warme kleuren' werden vaak genoemd.
