@@ -1,5 +1,14 @@
 # Design & Styling
 
+<img src="https://user-images.githubusercontent.com/27287809/160258087-418b1360-79d1-4278-b6ae-2e6ece34135c.jpg" width="400" align="right"/>
+Vervolgens zijn wij onderzoek gaan doen naar kleurgebruik, lettertypes, en andere styling en zijn hiermee verder gegaan met het designen van onze app.
+Bij het vragen aan wat studenten aan welke kleuren zij moesten denken bij het woord 'café' of 'kroeg', of bij het woord 'studentencafé', kwam hier uit dat de kleuren 'bruin', 'rood'', en 'groen' veel gekozen werd hiervoor. Ook 'pasteltinten' of 'warme kleuren' werden vaak genoemd.
+Aan de hand van deze antwoorden, en aan de hand van onderzoek naar de betekenis van bepaalde kleuren, hebben wij in eerste instantie een kleurenpalet opgesteld, die wij wilde implementeren in ons concept:
+
+Deze kleuren hebben wij geprobeerd toe te passen in het concept, maar waren hier uiteindelijk niet tevreden mee en hebben daarom besloten niet dit kleurenpalet te gebruiken. Wel zijn we hierdoor op meer ideeën gekomen over welke kleuren we wel zouden willen implementeren, meer daarover in de pagina over [Design & Styling](https://github.com/Michiel1998/Matchingapp-team2/wiki/design) van onze app.
+
+Qua fonts hebben wij over het algemeen het font "Poppins" gebruikt, en voor het logo bovenaan van Kroeg! hebben we van het font Cambria een svg gemaakt, en dit vervolgens in ons design gezet.
+
 <img src="https://user-images.githubusercontent.com/27287809/160414089-e209e5fc-667d-418d-ae09-3bbf2e3b564e.png" width="400"/>
 <img src="https://user-images.githubusercontent.com/27287809/160414168-42aa5e6a-eb46-48b8-90dc-adf651bd48c2.png" width="400"/>
 
