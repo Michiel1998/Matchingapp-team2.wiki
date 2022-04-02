@@ -1,5 +1,7 @@
 # Onderzoek Michiel over Mongoose
 
+Laten we beginnen met MongoDB. MongoDb is een database wat data opslaat als bijvoorbeeld documenten. Over het algemeen worden deze documenten gestructureerd in een JSON bestand.
+
 Mongoose makes it easier to interface with your database. By offering additional interface features like MongoDB validation, schema's and constructing better documents. It's an abstraction layer on top of MongoDB.
 
 # Wat is Mongoose?
