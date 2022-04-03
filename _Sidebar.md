@@ -1,5 +1,5 @@
 ## Project
-* [Ideas & Concept](https://github.com/Michiel1998/Matchingapp-team2/wiki/ideas-concepts)
+* [Ideas, Concept & Conceptualisatie](https://github.com/Michiel1998/Matchingapp-team2/wiki/ideas-concepts)
 * [Job Stories](https://github.com/Michiel1998/Matchingapp-team2/wiki/jobstories)
 * [Requirements](https://github.com/Michiel1998/Matchingapp-team2/wiki/requirement)
 * [Wireframes & Flow](https://github.com/Michiel1998/Matchingapp-team2/wiki/interface#het-resultaat)
