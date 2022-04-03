@@ -4,10 +4,11 @@ Op dinsdag kregen wij van de student assistenten Victor en Samantha feedback ove
 
 ## Feedback van Victor en Samantha (student assistenten)
 * Issues maken van problemen die we hadden, je kan aangeven wie het gaat fixen en welke labels erbij horen, screenshots van de code maken. Het kan hele kleine errors zijn. 
-> Wij stelde de vraag hoe de issues precies werken, wij hadden geen idee hoeveel issues er in moesten. 
+> Wij stelde de vraag hoe de issues precies werken, wij hadden geen idee hoeveel issues er in moesten, waardoor we ook niks in de issues hadden. Deze feedback hebben wij meteen toegepast, in onze github is te zien dat we ongeveer 40 issues al hebben staan! 
  
- 
-Branches: zolang je maar een aparte branch hebt om iets te pushen dan is het goed 
+* Branches, er moeten branches aangemaakt worden. Eerst push je alles naar de develop branche en daarna pas
+ je kan ook voor elke feature een eigen branche maken
+
 
 Welke item in nav actief is, welke pagina in nav balk is aangeklikt (dit laten zien in nav bar)
 
