@@ -22,9 +22,6 @@
 -	M., L. (2021, 12 december). Sass, Less, and Others: Which CSS Preprocessor Should You Choose? BitDegree. Geraadpleegd op 31 maart 2022, van https://www.bitdegree.org/tutorials/css-preprocessor/
 -	Mazza, M. (2015, 3 september). Embracing Sass: Why You Should Stop Using Vanilla CSS. Toptal Engineering Blog. Geraadpleegd op 29 maart 2022, van https://www.toptal.com/front-end/embracing-sass-why-you-should-stop-using-vanilla-css
 -	Michálek, M. (z.d.). Post-processing: Autoprefixer, Pixrem and Other. CSS Mine. Geraadpleegd op 31 maart 2022, van https://www.cssmine.com/ebook/postprocessing
--	Powell, K. (2021a, januari 21). Sass with auto-refresh (and more) made easy. YouTube. Geraadpleegd op 31 maart 2022, van https://www.youtube.com/watch?v=wYWf2m_yzBQ&feature=youtu.be
--	Powell, K. (2021b, februari 23). Stop using @import with Sass | @use and @forward explained. YouTube. Geraadpleegd op 31 maart 2022, van https://www.youtube.com/watch?v=CR-a8upNjJ0&feature=youtu.be
--	Powell, K. (2022, 9 maart). Stop using an extension to compile Sass. YouTube. Geraadpleegd op 31 maart 2022, van https://www.youtube.com/watch?v=o4cECvhrBo8&feature=youtu.be
 -	Renat. (2014, 8 september). CSS pre- vs. post-processing. CSS Park. Geraadpleegd op 31 maart 2022, van https://csspark.com/blog/css-pre-vs-post-processing/
 -	Rocheleau, J. (2018, 1 november). CSS Post-Processors For Beginners: Tips and Resources. Hongkiat. Geraadpleegd op 31 maart 2022, van https://www.hongkiat.com/blog/css-post-processors-tips-resources/
 
@@ -32,8 +29,9 @@
 
 -	How to fix an Undefined Variable Error in SCSS? (2020, 24 november). Stack Overflow. Geraadpleegd op 31 maart 2022, van https://stackoverflow.com/questions/64980432/how-to-fix-an-undefined-variable-error-in-scss
 -	Old-fashioned Opossum. (2021, 20 januari). how to import a variable from another file scss Code Example. Code Grepper. Geraadpleegd op 31 maart 2022, van https://www.codegrepper.com/code-examples/css/how+to+import+a+variable+from+another+file+scss
--	Powell, K. (2021a, februari 23). Stop using @import with Sass | @use and @forward explained. YouTube. Geraadpleegd op 31 maart 2022, van https://www.youtube.com/watch?v=CR-a8upNjJ0&feature=youtu.be
--	Powell, K. (2021b, maart 12). Get your stylesheets more organized with Sass partials. YouTube. Geraadpleegd op 31 maart 2022, van https://www.youtube.com/watch?v=9Ld-aOKsEDk&feature=youtu.be
+-	Powell, K. (2021a, januari 21). Sass with auto-refresh (and more) made easy. YouTube. Geraadpleegd op 31 maart 2022, van https://www.youtube.com/watch?v=wYWf2m_yzBQ&feature=youtu.be
+-	Powell, K. (2021b, februari 23). Stop using @import with Sass | @use and @forward explained. YouTube. Geraadpleegd op 31 maart 2022, van https://www.youtube.com/watch?v=CR-a8upNjJ0&feature=youtu.be
+-	Powell, K. (2021c, maart 12). Get your stylesheets more organized with Sass partials. YouTube. Geraadpleegd op 31 maart 2022, van https://www.youtube.com/watch?v=9Ld-aOKsEDk&feature=youtu.be
 -	Powell, K. (2022, 9 maart). Stop using an extension to compile Sass. YouTube. Geraadpleegd op 31 maart 2022, van https://www.youtube.com/watch?v=o4cECvhrBo8&feature=youtu.be
 -	SASS - use variables across multiple files. (2013, 11 juli). Stack Overflow. Geraadpleegd op 31 maart 2022, van https://stackoverflow.com/questions/17598996/sass-use-variables-across-multiple-files
 -	Sass: @forward. (z.d.). Sass-Lang.Com. Geraadpleegd op 31 maart 2022, van https://sass-lang.com/documentation/at-rules/forward
