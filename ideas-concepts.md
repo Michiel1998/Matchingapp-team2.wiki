@@ -45,8 +45,20 @@ Laiba was begonnen met de eerste schermen maken
 
 vervolgens is Yara daarop doorgegaan en heeft vele iteraties gemaakt
 
-<img src="" width="150"/>
-<img src="" width="150"/>
+<img src="https://user-images.githubusercontent.com/27287809/161435741-765e718d-d3c2-4134-97f4-2a40c3fca304.png" width="150"/>
+<img src="https://user-images.githubusercontent.com/27287809/161435742-9acbf5b6-620a-4ff0-b86e-9325f6df8c40.png" width="150"/>
+<img src="https://user-images.githubusercontent.com/27287809/161435743-88262af8-1a81-4fc5-9b7b-9ccbbeb3882a.png" width="150"/>
+<img src="https://user-images.githubusercontent.com/27287809/161435738-6bffd71e-f363-40ba-89d6-5f908db9fa6e.png" width="150"/>
+<img src="https://user-images.githubusercontent.com/27287809/161435739-29163401-410d-4082-a2c7-290dd432ba45.png" width="150"/>
+<img src="https://user-images.githubusercontent.com/27287809/161435740-28bcb97b-756f-42d1-a181-b46fce1c09e9.png" width="150"/>
+
+<img src="https://user-images.githubusercontent.com/27287809/161435740-28bcb97b-756f-42d1-a181-b46fce1c09e9.png" width="150"/>
+<img src="https://user-images.githubusercontent.com/27287809/161435740-28bcb97b-756f-42d1-a181-b46fce1c09e9.png" width="150"/>
+
+![Home – 8](https://user-images.githubusercontent.com/27287809/161435866-bce770ab-97fb-4b6d-83bf-ee11219a9141.png)
+![iPhone 13, 12 Pro Max – 11](https://user-images.githubusercontent.com/27287809/161435869-db974280-ec73-45e6-a63d-e161196b9532.png)
+![Home – 7](https://user-images.githubusercontent.com/27287809/161435870-cb1d6cc0-edbc-4d5e-ae89-5155086a73e1.png)
+
 
 ## Eindresultaat
 https://huisgenoot-matching.herokuapp.com/
