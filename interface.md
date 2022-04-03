@@ -32,6 +32,7 @@ We hebben meer pagina’s gemaakt, we hebben ook besloten ander kleurenpalet te 
 ### Het resultaat: 
 
 **lofi schermen**
+
 <img width="175" alt="Schermafbeelding 2022-04-03 om 09 27 03" src="https://user-images.githubusercontent.com/94360732/161416635-a6c5efb7-72cc-42e6-80e1-6023fea43ef9.png">
 <img width="175" alt="Schermafbeelding 2022-04-03 om 09 27 15" src="https://user-images.githubusercontent.com/94360732/161416640-88ea3347-fd80-4fb1-bef6-1bbe7ef0cd72.png">
 <img width="175" alt="Schermafbeelding 2022-04-03 om 09 27 27" src="https://user-images.githubusercontent.com/94360732/161416645-0f48cca3-3de2-4435-a698-3da42044288f.png">
