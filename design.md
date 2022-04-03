@@ -17,6 +17,8 @@ Aan de hand van deze antwoorden, en aan de hand van onderzoek naar de betekenis 
 
 Deze kleuren hebben wij geprobeerd toe te passen in het concept, maar waren hier uiteindelijk niet tevreden mee en hebben daarom besloten niet dit kleurenpalet te gebruiken. Wel zijn we hierdoor op meer ideeën gekomen over welke kleuren we wel zouden willen implementeren. 
 
+<img src="https://user-images.githubusercontent.com/27287809/161437713-4b4af0aa-9a87-44e3-ba3c-14cf92e69936.png" width="300"/>
+
 Qua fonts hebben wij over het algemeen het font "Poppins" gebruikt, en voor het logo bovenaan van Kroeg! hebben we van het font Cambria een svg gemaakt, en dit vervolgens in ons design gezet.
 
 <img src="https://user-images.githubusercontent.com/27287809/160414089-e209e5fc-667d-418d-ae09-3bbf2e3b564e.png" width="400"/>
