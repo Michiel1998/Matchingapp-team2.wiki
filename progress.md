@@ -33,8 +33,6 @@ Yara en Laiba zijn aan de slag gegaan met de wiki en het design van onze app in 
 
 ## Week 2
 
-### Gezamelijk
-
 ### Danian
 
 Week twee ging van start met een probleem. We hadden weliswaar een applicatie met functionaliteiten zonder stijling of een applicatie met stijling zonder functionaliteiten. In het weekend hadden we afgesproken om gezamenlijk te kijken naar de foutmelding die ontstond zodra de gebruiker een kroeg probeert toe te voegen aan de lijst met favorieten. Aangezien Michiel de functionaliteit had uitgewerkt leek het mij verstandig om er met hem doorheen te gaan in de hoop dat hij iets ziet wat ik over het hoofd zie. Na het een en ander uitgeprobeerd te hebben zag ik dat er in mijn code een spatie stond tussen /discover/ en <%= bar._id %> terwijl deze spatie niet in Michiel zijn code stond. Ondanks dat het ons sterk leek dat een spatie ervoor zou kunnen zorgen dat heel de functionaliteit instort heb ik de spatie ertussenuit gehaald en de Code opnieuw gestart. Na het verwijderen van die spatie werkte de functionaliteit weer, althans dat dachten we. 
