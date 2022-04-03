@@ -13,5 +13,5 @@ De coding agreements zijn:
 *  Laat comments achter op verschillende elementen van je code 
 
 
-## Bron
+### Bron
 https://www.browserstack.com/guide/coding-standards-best-practices#:~:text=Practices%20To%20Follow-,What%20are%20Coding%20Standards%3F,sophisticated%20and%20highly%20functional%20code.
