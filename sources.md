@@ -1,7 +1,5 @@
 # Sources
 
-## Gezamelijk onderzoek
-
 ## Danian onderzoek
 
 ## Laiba onderzoek
