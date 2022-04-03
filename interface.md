@@ -56,8 +56,6 @@ We hebben meer pagina’s gemaakt, we hebben ook besloten ander kleurenpalet te 
 <img width="200" alt="Schermafbeelding 2022-04-03 om 09 34 03" src="https://user-images.githubusercontent.com/94360732/161416982-9717d22a-2317-4e90-91c9-68a8bca24022.png">
 
 
-
-
 ### Klikbare prototype
 
 De link: https://xd.adobe.com/view/32926b42-4d70-4f0e-bfde-0ebe69514ff6-67c1/
