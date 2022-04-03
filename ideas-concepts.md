@@ -8,11 +8,6 @@ Studenten komen op onze app, zoekend naar een leuke kroeg, café of bar die bij 
 
 Mocht de student een kroeg gevonden hebben, daar zijn, maar geen idee wat ze zouden willen bestellen, kunnen ze gebruik maken van onze "Cocktail Generator", die uit een selectie van cocktails, één willekeurige cocktail uitkiest voor je. Hij laat dan vervolgens je een plaatje van de cocktail zien met de naam en ingrediënten en deze kan de student laten zien bij de bar!
 
-## Eindresultaat
-https://huisgenoot-matching.herokuapp.com/
-
-## Conceptualisatie
-
 ### Ontstaan
 
 Dit idee is voortgekomen uit een brainstorm sessie met ons team, waarbij we het er allemaal mee eens waren dat dit een super tof concept is om uit te werken.
@@ -36,3 +31,22 @@ Aan de hand van deze antwoorden, en aan de hand van onderzoek naar de betekenis 
 Deze kleuren hebben wij geprobeerd toe te passen in het concept, maar waren hier uiteindelijk niet tevreden mee en hebben daarom besloten niet dit kleurenpalet te gebruiken. Wel zijn we hierdoor op meer ideeën gekomen over welke kleuren we wel zouden willen implementeren, meer daarover in de pagina over [Design & Styling](https://github.com/Michiel1998/Matchingapp-team2/wiki/design) van onze app.
 
 Qua fonts hebben wij over het algemeen het font "Poppins" gebruikt, en voor het logo bovenaan van Kroeg! hebben we van het font Cambria een svg gemaakt, en dit vervolgens in ons design gezet.
+
+## Conceptualisatie
+
+Laiba was begonnen met de eerste schermen maken
+
+<img src="https://user-images.githubusercontent.com/27287809/161435461-9957265c-73e5-4e89-be75-fa6743f9bd4c.png" width="150"/>
+<img src="https://user-images.githubusercontent.com/27287809/161435462-3daea579-2919-41ea-91d2-0b4b4d2ed14b.png" width="150"/>
+<img src="https://user-images.githubusercontent.com/27287809/161435463-31be5f58-7a37-46b1-be2c-2e1ca37a7deb.png" width="150"/>
+<img src="https://user-images.githubusercontent.com/27287809/161435464-79bf0262-3b25-4bd1-91eb-98ee8aa76c89.png" width="150"/>
+<img src="https://user-images.githubusercontent.com/27287809/161435465-401e46c5-ee86-4974-be46-38c0c53600e4.png" width="150"/>
+<img src="https://user-images.githubusercontent.com/27287809/161435466-9b98359e-efed-4f20-beaa-d41c06f18581.png" width="150"/>
+
+vervolgens is Yara daarop doorgegaan en heeft vele iteraties gemaakt
+
+<img src="" width="150"/>
+<img src="" width="150"/>
+
+## Eindresultaat
+https://huisgenoot-matching.herokuapp.com/
