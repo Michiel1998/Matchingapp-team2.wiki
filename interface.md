@@ -59,7 +59,7 @@ We hebben meer pagina’s gemaakt, we hebben ook besloten ander kleurenpalet te 
 
 
 
-**klikbare prototype**
+**Klikbare prototype**
 
 De link: https://xd.adobe.com/view/32926b42-4d70-4f0e-bfde-0ebe69514ff6-67c1/
 
