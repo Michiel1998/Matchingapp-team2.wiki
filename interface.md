@@ -31,7 +31,7 @@ We hebben meer pagina’s gemaakt, we hebben ook besloten ander kleurenpalet te 
 
 ### Het resultaat: 
 
-**lofi schermen**
+**LOFI schermen**
 
 <img width="175" alt="Schermafbeelding 2022-04-03 om 09 27 03" src="https://user-images.githubusercontent.com/94360732/161416635-a6c5efb7-72cc-42e6-80e1-6023fea43ef9.png">
 <img width="175" alt="Schermafbeelding 2022-04-03 om 09 27 15" src="https://user-images.githubusercontent.com/94360732/161416640-88ea3347-fd80-4fb1-bef6-1bbe7ef0cd72.png">
@@ -44,6 +44,22 @@ We hebben meer pagina’s gemaakt, we hebben ook besloten ander kleurenpalet te 
 
 
 
+**HIFI schermen**
 
-hifi
+<img width="200" alt="Schermafbeelding 2022-04-03 om 09 33 17" src="https://user-images.githubusercontent.com/94360732/161416951-c9e9c7ae-907b-4cd2-9f01-3118224ba75b.png">
+<img width="200" alt="Schermafbeelding 2022-04-03 om 09 33 25" src="https://user-images.githubusercontent.com/94360732/161416956-0b971525-bf9e-4594-ad16-7ade24daf409.png">
+<img width="200" alt="Schermafbeelding 2022-04-03 om 09 33 31" src="https://user-images.githubusercontent.com/94360732/161416961-b476cfdf-94e0-4f66-8f57-c96fe9d1e432.png">
+<img width="200" alt="Schermafbeelding 2022-04-03 om 09 33 36" src="https://user-images.githubusercontent.com/94360732/161416974-6c405ff6-ec5e-45e4-961d-be0d97636d0d.png">
+<img width="200" alt="Schermafbeelding 2022-04-03 om 09 33 44" src="https://user-images.githubusercontent.com/94360732/161416978-37030ca0-b70f-40c2-b24c-0e620155fc5d.png">
+<img width="200" alt="Schermafbeelding 2022-04-03 om 09 33 52" src="https://user-images.githubusercontent.com/94360732/161416979-754cb98e-2510-4de1-8101-c15ec6a41edc.png">
+<img width="200" alt="Schermafbeelding 2022-04-03 om 09 33 58" src="https://user-images.githubusercontent.com/94360732/161416981-17294cbf-d275-49e4-9432-d355ef691574.png">
+<img width="200" alt="Schermafbeelding 2022-04-03 om 09 34 03" src="https://user-images.githubusercontent.com/94360732/161416982-9717d22a-2317-4e90-91c9-68a8bca24022.png">
+
+
+
+
+
+**klikbare prototype**
+
+De link: https://xd.adobe.com/view/32926b42-4d70-4f0e-bfde-0ebe69514ff6-67c1/
 
