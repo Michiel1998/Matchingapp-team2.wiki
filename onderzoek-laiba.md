@@ -25,11 +25,6 @@ Verder heb ik niet echt de tijd gehad om met gulp te experimenteren, ik vond het
 
 
 
-## Populaire bundlers
-
-
-## Gekozen bundler en hoe te implementeren?
-
 ## Bron
 
 https://www.techopedia.com/definition/16359/build-tool#:~:text=Build%20tools%20are%20programs%20that,a%20usable%20or%20executable%20form.
