@@ -4,6 +4,31 @@
 
 ## Laiba onderzoek
 
+Build tool | Techopedia
+
+https://www.techopedia.com/definition/16359/build-tool#:~:text=Build%20tools%20are%20programs%20that,a%20usable%20or%20executable%20form.
+
+Best Software Build Tools - CI/CD Tools Universe | Plutora
+
+https://www.plutora.com/ci-cd-tools/software-build-tools
+
+Quick Start | gulp.js
+
+https://gulpjs.com/docs/en/getting-started/quick-start/
+
+Gulp-concat | npm | 13 November 2016
+
+https://www.npmjs.com/package/gulp-concat
+
+Gulp-clean-css | npm | 15 Maart 2020
+
+https://www.npmjs.com/package/gulp-clean-css
+
+Gulp 4: How to Minify & Bundle CSS Files | Devtuts | 6 Augustus 2020
+https://www.youtube.com/watch?v=imnjg2KEKdU
+
+
+
 ## Michiel onderzoek
 
 ## Yara onderzoek
