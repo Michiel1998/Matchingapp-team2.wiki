@@ -39,7 +39,8 @@ Na het installeren van gulp en de extensions, ging ik het testen door een gulpfi
 `exports.default = defaultTask`
 
 In mijn terminal typte ik in gulp en zag ik staan
-<img width="250" alt="docs-gulp-command" src="https://user-images.githubusercontent.com/94360732/161508477-fe3ad5c5-271d-4f85-be59-0be56d890325.png">
+
+<img width="500" alt="docs-gulp-command" src="https://user-images.githubusercontent.com/94360732/161508477-fe3ad5c5-271d-4f85-be59-0be56d890325.png">
 (bron afbeelding gulpjs.com)
 
 
