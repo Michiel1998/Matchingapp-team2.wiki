@@ -23,6 +23,14 @@ Nu dat er een basis voor de techniek staat is het tijd om verder te werken aan h
 Op 24 en 25 maart ben ik aan de slag gegaan met het stijlen van de HTML. Dit heb ik gedaan op basis van Laiba en Yara hun ontwerp voor onze applicatie. Zo eindigde we de eerste week met een mooi basis voor onze applicatie en gingen we de tweede week in met de doelstelling om de favorieten functionaliteit opnieuw werkend te krijgen, aangezien deze het niet meer deed na de stijling. 
 
 ### Laiba
+Aan het begin van de week kwamen wij bij elkaar om te discussiëren, welke taken en wat we precies gaan doen. 
+Ik kreeg de taak om samen met Yara de wiki bij te houden en aan stijling te werken. Michiel en Danian waren bezig met de backend van de applicatie. 
+Ik heb samen met Yara de wiki helemaal vorm gegevens en ook geprobeerd alles in te vullen. Samen in de medialounge hebben wij ook een leuke design gemaakt voor de app. 
+Naast de stijling moesten wij ook beginnen met onze onderzoek aan Backend. Ik had het onderwerp builders gekozen. Ik had eerder al Gulp gedownload, maar ik heb jammer genoeg niet veel kunnen doen met gulp. Ik wou met mijn onderzoek gulp files aanmaken en de css hiermee koppelen. Ik wou met Gulp losse css bestandjes naar een gehele css bestand maken. 
+Dit was best wel moeilijk, ik zou voor dit verschillende soorten tutorials volgen. 
+Ik ga dit de aankomende week helemaal afmaken.
+
+
 
 ### Michiel
 Nadat we met ze vieren waren ingedeeld zijn we meteen gaan overleggen. Wat had wie al gedaan en met welk concept gingen we verder aan de slag. We vonden allemaal ons eigen concept erg leuk en interessant maar moesten ook kijken naar waar we al de meeste functionaliteiten voor hadden. Danian en ik hadden al een log in functie en ik was al een beetje bezig geweest met een like functie. In eerste instantie wilde we verder gaan met mijn huisgenoot zoek app. Alleen kwamen we er via Robert achter dat je dan vanuit twee verschillende gebruikers de app moest gaan maken. Dit was nog wel een vrij grote uitdaging voor 2 weken dus hebben we ons concept aangepast. We hebben een kroegen matching app bedacht, hierbij hoeft er maar vanuit 1 kant geliked te worden. Een kroeg hoeft jou namelijk niet terug te liken over het algemeen ;). Nadat het concept duidelijk was konden we aan de slag met het verdelen van de taken. We zijn gaan kijken naar ieders functionaliteiten en wat iedereen nog moest doen aan eventuele herkansingen. We kwamen er snel achter dat Danian een goeie log in basis had met het hosten van een sessie, dit is iets wat een must was voor backend. We hebben toen besloten zijn login en registeren functie als basis te nemen van onze website.
@@ -57,6 +65,18 @@ Op 29 maart ben ik verder gegaan met het toevoegen van stijling aan de profiel e
 31 maart heb ik verder gekeken naar hoe je naast de naam van een cocktail ook de bijbehorende thumbnail kan weergeven, ben ik verdergegaan met het onderzoek naar passport en password hashing en heb ik mijn progressie gedocumenteerd. 
 
 ### Laiba
+Het eindweek!!! 
+Wij waren bijna al klaar met onze app. Wij gingen op dinsdag in een meeting met de student assistenten, wij kregen verschillende feedback van ze en die moesten we allemaal in onze app erin verwerken. (voor meer info zie wiki kopje feedback)
+
+Na het ontvangen van de feedback van de student assistenten. Kreeg ik deze week de taak om aan de dislike functie te werken. 
+Dit vond ik heel lastig, ik moest eerder alle vakken herkansen, waardoor ik mijn app ook niet af had. Ik moest een nieuwe functie maken waar ik totaal niet had aangewerkt. 
+Het was heel erg moeilijk, ik kwam steeds issues tegen, die ik gelukkig met de docent samen kon oplossen. 
+Uiteindelijk met dank aan de hulp van de docenten, heb ik mijn dislike functie af kunnen maken. 
+
+Voor Gulp moest ik ook een hele andere richting, ik had de css bestanden al gekoppeld en die had ik bijna naar een gehele css bestand gezet. Jammer genoeg moest ik heel iets anders doen. Yara was bezig met het implementeren van SCSS en zij zei dat ze met SCCS ook een main bestand kan maken. Toen kreeg ik het advies dat ik met mijn gulp de SCCS van Yara moet schoonmaken.
+Ik ging meer onderzoek hiernaar doen, ik heb uiteindelijk via npm een voorbeeld gevonden hoe je met gulp SCSS kan schoon maken. 
+Die ben ik gaan volgen, ik heb een paar errors steeds gekregen waardoor ik het niet kon afmaken. 
+Ik vond dit heel jammer, want ik deed echt mijn best om een werkend gulpfile te hebben. 
 
 ### Michiel
 
