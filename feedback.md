@@ -12,19 +12,20 @@ Op dinsdag kregen wij van de student assistenten Victor en Samantha feedback ove
 Wij hebben na de feedback gesprekken verschillende branches gemaakt, elk feature een branche gegeven en daarna een pull request gedaan, eerst naar develop gepusht en daarna naar de main. 
 
 * Welke item in nav actief is, welke pagina in nav balk is aangeklikt (dit laten zien in nav bar)
+> wanneer er geklikt werd op een pagina, je zag het niet terug in de nav balk welke pagina je erop staat, ze zeiden dat we dit ook beter kunnen doen. Hoe wij dit hebben aangepakt is, we hebben de icons die in onze nav balk staan lichtere kleur gegeven, zo kan je zien op welke pagina je staat.
 
-Filteren in database en die terugkrijgen
-Of 
-If else statement erin zitten 
+* Filteren (in de database) en die terugkrijgen
+> De student assistenten gaven aan als wij nog tijd hebben, dat we de filter functie erbij kunnnen toevoegen, die wouden wij ook heel graagr doen, maar jammer genoeg hadden wij niet genoeg tijd 
 
-Dislike toevoegen dan is de app al af 
-
-Filteren kijken als we nog tijd over hebben 
-
-Api met plaatjes erin (random cocktail generator) 
+* Dislike toevoegen dan is de app al af 
+> Wij hadden wel een werkend like functie, ze wouden dat wij het gingen afmaken door een dislike functie toe te voegen. 
+Daar ging Laiba aan de slag, ze heeft van verschillende docenten hulp gekregen om de dislike functie af te maken. 
 
 
-Url van afbeelding in string zetten 
+* Api met plaatjes erin (random cocktail generator) 
+> De API die in onze app gebruikt is, is de cocktail generator, zo kan je een random cocktails bestellen. Wij hadden nog geen plaatjes staan, die hebben wij erin gezet. (de API had al plaatjes, wij moesten die net als de naam erin krijgen) 
 
-Issues komen in je to do’s (projects)
-De to do’s kan allemaal in je issues staan
+* Url van afbeelding in string zetten
+> Deze hebben wij ook meteen aangepast.  
+
+Wij hebben deze punten allemaal verwerkt, verder willen wij nog de student assistenten bedanken. Wij hebben door deze feedback een goed werkend app kunnen maken.
