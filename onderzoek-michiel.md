@@ -81,6 +81,9 @@ Zoals je kan zien zorgt Mongoose ervoor dat ik makkelijk en flexibel schemas kan
 Ik vond Mongoose erg prettig werken, het was ten eerste duidelijk hoe een schema er uit moest zien en het wat er makkelijk om iets aan te passen. Er was erg veel te vinden op het internet over hoe je Mongoose het beste kon gebruiken. In de toekomst zou ik Mongoose eventueel ook gebruiken. De ingebouwde validatie zorgt ook echt voor een verbetering van je applicatie. 
 
 ## Bronnen
-https://code.tutsplus.com/articles/an-introduction-to-mongoose-for-mongodb-and-nodejs--cms-29527
-https://mongoosejs.com/docs/models.html
-https://vegibit.com/mongoose-validation-examples/
+Munro, J. (2017, 9 oktober). An Introduction to Mongoose for MongoDB and Node.js. Code Envato Tuts+. Geraadpleegd op 1 april 2022, van https://code.tutsplus.com/articles/an-introduction-to-mongoose-for-mongodb-and-nodejs--cms-29527
+
+
+Mongoose v6.2.9: Models. (z.d.). Mongoosejs. Geraadpleegd op 1 april 2022, van https://mongoosejs.com/docs/models.html
+
+Mongoose v6.2.9: Models. (z.d.). Mongoosejs. Geraadpleegd op 1 april 2022, van https://mongoosejs.com/docs/models.html
