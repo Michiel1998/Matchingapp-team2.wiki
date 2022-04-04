@@ -43,10 +43,22 @@ In mijn terminal typte ik in gulp en zag ik staan
 <img width="500" alt="docs-gulp-command" src="https://user-images.githubusercontent.com/94360732/161508477-fe3ad5c5-271d-4f85-be59-0be56d890325.png">
 (bron afbeelding gulpjs.com)
 
+## Hoe werkt Gulp
+Gulp werkt gewoon als javascript, je spreekt je variabele boven aan en daarna kan je verschillende tasks aanmaken. Met tasks geef je een opdracht om iets te doen. 
+
+<img width="346" alt="Schermafbeelding 2022-04-04 om 11 16 30" src="https://user-images.githubusercontent.com/94360732/161513302-db8f63c6-563b-4d00-b774-d63266b6195b.png">
+
+Verder wordt er ook pipe gebruikt. Pipe is "The readable.pipe() method attaches a Writable stream to the readable, causing it to switch automatically into flowing mode and push all of its data to the attached Writable. The flow of data will be automatically managed so that the destination Writable stream is not overwhelmed by a faster Readable stream." (Node.js, stream readable pipe destination options)
+Makkelijk gezegd met pipe kan je meerdere tasks opgeven. 
+
 
 ## Experiment
-Verder heb ik niet echt de tijd gehad om met gulp te experimenteren, ik vond het best wel moeilijk om het verder op te starten.
+Na het downloaden van gulp ging ik aan de slag met het schoonmaken van mijn scss files. 
+Ik heb verschillende tutorials gevolgd, opgezocht en uiteindelijk mijn eigen code gemaakt. 
 
+<img width="575" alt="Schermafbeelding 2022-04-04 om 11 09 20" src="https://user-images.githubusercontent.com/94360732/161511973-d7ec5159-080b-452e-af6f-ca83827eafb6.png">
+
+<img width="497" alt="Schermafbeelding 2022-04-04 om 11 09 43" src="https://user-images.githubusercontent.com/94360732/161512044-689a7687-55ea-4996-bc78-0c31d5f2c5a3.png">
 
 
 ## Bron
@@ -62,4 +74,6 @@ https://www.npmjs.com/package/gulp-concat
 https://www.npmjs.com/package/gulp-clean-css
 
 https://www.youtube.com/watch?v=imnjg2KEKdU
+
+https://nodejs.org/api/stream.html#stream_readable_pipe_destination_options
 
