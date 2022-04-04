@@ -37,6 +37,8 @@ Munro, J. (2017, 9 oktober). An Introduction to Mongoose for MongoDB and Node.js
 
 Mongoose v6.2.9: Models. (z.d.). Mongoosejs. Geraadpleegd op 1 april 2022, van https://mongoosejs.com/docs/models.html
 
+Mongoose v6.2.9: Models. (z.d.). Mongoosejs. Geraadpleegd op 1 april 2022, van https://mongoosejs.com/docs/models.html
+
 ## Yara onderzoek
  
 ### Preprocessors, Postprocessors
