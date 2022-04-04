@@ -55,6 +55,7 @@ Makkelijk gezegd met pipe kan je meerdere tasks opgeven.
 ## Experiment
 Na het downloaden van gulp ging ik aan de slag met het schoonmaken van mijn scss files. 
 Ik heb verschillende tutorials gevolgd, opgezocht en uiteindelijk mijn eigen code gemaakt. 
+Ik heb de stappen van npmjs.com
 
 <img width="575" alt="Schermafbeelding 2022-04-04 om 11 09 20" src="https://user-images.githubusercontent.com/94360732/161511973-d7ec5159-080b-452e-af6f-ca83827eafb6.png">
 
