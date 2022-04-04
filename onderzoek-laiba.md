@@ -60,6 +60,8 @@ Ik heb verschillende tutorials gevolgd, opgezocht en uiteindelijk mijn eigen cod
 
 <img width="497" alt="Schermafbeelding 2022-04-04 om 11 09 43" src="https://user-images.githubusercontent.com/94360732/161512044-689a7687-55ea-4996-bc78-0c31d5f2c5a3.png">
 
+Ik heb dus verschillende taken doorgegeven, bij regel 10 tot 16 wil ik mijn scss schoon maken. In mijn terminal zie ik minify staan, maar verder zie ik geen verandering aan de code, ik weet niet wat fout is gegaan
+
 
 ## Bron
 
