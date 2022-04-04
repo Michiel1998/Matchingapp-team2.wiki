@@ -87,3 +87,10 @@ Munro, J. (2017, 9 oktober). An Introduction to Mongoose for MongoDB and Node.js
 Mongoose v6.2.9: Models. (z.d.). Mongoosejs. Geraadpleegd op 1 april 2022, van https://mongoosejs.com/docs/models.html
 
 Mongoose v6.2.9: Models. (z.d.). Mongoosejs. Geraadpleegd op 1 april 2022, van https://mongoosejs.com/docs/models.html
+
+
+M001: MongoDB Basics | MongoDB University. (z.d.). MongoDB Uni. Geraadpleegd op 1 april 2022, van https://university.mongodb.com/courses/M001/about?_ga=2.258741066.1919176454.1649072313-2047245957.1644245360&_gac=1.180179158.1646664050.Cj0KCQiA95aRBhCsARIsAC2xvfxctZY7lWoAp52XeEkbBmkjn-wft05lplIX8SVhyw_gM2eZFLxpi70aAiYuEALw_wcB
+
+
+M001: MongoDB Basics | MongoDB University. (z.d.). MongoDB Uni. Geraadpleegd op 1 april 2022, van https://university.mongodb.com/courses/M001/about?_ga=2.258741066.1919176454.1649072313-2047245957.1644245360&_gac=1.180179158.1646664050.Cj0KCQiA95aRBhCsARIsAC2xvfxctZY7lWoAp52XeEkbBmkjn-wft05lplIX8SVhyw_gM2eZFLxpi70aAiYuEALw_wcB
+
