@@ -32,6 +32,9 @@ https://www.youtube.com/watch?v=imnjg2KEKdU
 
 ## Michiel onderzoek
 
+Munro, J. (2017, 9 oktober). An Introduction to Mongoose for MongoDB and Node.js. Code Envato Tuts+. Geraadpleegd op 1 april 2022, van https://code.tutsplus.com/articles/an-introduction-to-mongoose-for-mongodb-and-nodejs--cms-29527
+
+
 ## Yara onderzoek
  
 ### Preprocessors, Postprocessors
